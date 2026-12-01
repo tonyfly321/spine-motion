@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spine 动物动作制作"
+  short_description: "学习现有动物动作规范，以稀疏关键姿势和曲线制作可编辑的 Spine 动画"
+  default_prompt: "使用 $spine-motion-authoring，分析指定动物骨架并按稀疏关键姿势生成所需动作。"

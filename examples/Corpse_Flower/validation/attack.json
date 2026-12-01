@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "animation": "attack",
+  "duration": 1.4,
+  "timelines": 42,
+  "keys": 149,
+  "loop_endpoint_states_checked": false,
+  "requires_review": false,
+  "density_review": [],
+  "constraint_loop_review": [],
+  "errors": [],
+  "warnings": [
+    "statistics and semantic plan cannot prove absence of fixed-step code; review authoring method",
+    "no runtime sampling performed; contact, curve tangents, meshes and playback remain visual/pose checks"
+  ]
+}

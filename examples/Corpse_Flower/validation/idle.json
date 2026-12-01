@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "animation": "idle",
+  "duration": 2.4,
+  "timelines": 41,
+  "keys": 83,
+  "loop_endpoint_states_checked": true,
+  "requires_review": false,
+  "density_review": [],
+  "constraint_loop_review": [],
+  "errors": [],
+  "warnings": [
+    "statistics and semantic plan cannot prove absence of fixed-step code; review authoring method",
+    "no runtime sampling performed; contact, curve tangents, meshes and playback remain visual/pose checks"
+  ]
+}

@@ -1,0 +1,1245 @@
+{
+  "animation": "attack",
+  "duration": 1.4,
+  "loop": false,
+  "motion_space": "in_place",
+  "events": [
+    {
+      "id": "start",
+      "time": 0,
+      "purpose": "以已有弯曲主茎姿态开始，嘴闭合"
+    },
+    {
+      "id": "mouth_prepare",
+      "time": 0.1667,
+      "purpose": "切换可变形嘴部，唇瓣开始张开"
+    },
+    {
+      "id": "coil",
+      "time": 0.3,
+      "purpose": "主茎后缩到蓄势极值，嘴完全张开"
+    },
+    {
+      "id": "leaf_coil",
+      "time": 0.3667,
+      "purpose": "叶片晚于主茎完成蓄势"
+    },
+    {
+      "id": "reach",
+      "time": 0.4667,
+      "purpose": "花头向前扑到攻击位置"
+    },
+    {
+      "id": "bite",
+      "time": 0.5667,
+      "purpose": "上下唇瓣快速合拢，咬击接触"
+    },
+    {
+      "id": "leaf_tip",
+      "time": 0.6333,
+      "purpose": "叶片末端达到延迟前摆极值"
+    },
+    {
+      "id": "bite_hold",
+      "time": 0.6667,
+      "purpose": "短暂保持咬合位置后开始回收"
+    },
+    {
+      "id": "recoil",
+      "time": 0.8,
+      "purpose": "主茎回收越过平衡点"
+    },
+    {
+      "id": "leaf_recoil",
+      "time": 0.8667,
+      "purpose": "叶片延迟反向回弹"
+    },
+    {
+      "id": "leaf_settle",
+      "time": 1,
+      "purpose": "叶片末段回弹衰减"
+    },
+    {
+      "id": "settle",
+      "time": 1.1,
+      "purpose": "主茎小幅反向缓冲"
+    },
+    {
+      "id": "leaf_end",
+      "time": 1.1667,
+      "purpose": "叶片根部回到平衡附近"
+    },
+    {
+      "id": "end",
+      "time": 1.4,
+      "purpose": "恢复攻击初态与闭嘴姿势"
+    }
+  ],
+  "tracks": [
+    {
+      "path": [
+        "bones",
+        "vine3g3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3f3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3b3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3c3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3h3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3i3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3j3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3d3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3e3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3k3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine1",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine2",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留该部位已有初态；未动的地刺保持收起，不重复铺键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2b",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2c",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2d",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2e",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2f",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2g",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2h",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2i",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "主茎的初态、蓄势、前扑、咬合保持、回弹与恢复关键姿势，曲线完成中间运动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "head_mouth_open100%",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        },
+        {
+          "time": 0.6667,
+          "event": "bite_hold",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        },
+        {
+          "time": 0.8,
+          "event": "recoil",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "花头抵消部分主茎弯曲，以嘴朝前完成咬击并在恢复时稳定视线"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "head_mouth_open100%2",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        },
+        {
+          "time": 0.1667,
+          "event": "mouth_prepare",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "上唇从近闭合到张开极值，再快速合拢；隐藏后恢复绑定角度以便动作切换"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "head_mouth_open100%3",
+        "rotate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        },
+        {
+          "time": 0.1667,
+          "event": "mouth_prepare",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        },
+        {
+          "time": 0.3,
+          "event": "coil",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        },
+        {
+          "time": 0.4667,
+          "event": "reach",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        },
+        {
+          "time": 1.1,
+          "event": "settle",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "下唇与上唇反向展开并合拢，咬合具有明确接触时刻，结尾恢复绑定角度"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm",
+        "rotate"
+      ],
+      "key_budget": 6,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.3667,
+          "event": "leaf_coil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.8667,
+          "event": "leaf_recoil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.1667,
+          "event": "leaf_end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm",
+        "rotate"
+      ],
+      "key_budget": 6,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.3667,
+          "event": "leaf_coil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.8667,
+          "event": "leaf_recoil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.1667,
+          "event": "leaf_end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm2",
+        "rotate"
+      ],
+      "key_budget": 6,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.3667,
+          "event": "leaf_coil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.8667,
+          "event": "leaf_recoil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.1667,
+          "event": "leaf_end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm2",
+        "rotate"
+      ],
+      "key_budget": 6,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.3667,
+          "event": "leaf_coil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 0.8667,
+          "event": "leaf_recoil",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.1667,
+          "event": "leaf_end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片比主茎晚蓄势、晚前摆、晚回弹，体现柔性和惯性"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm3",
+        "rotate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 0.6333,
+          "event": "leaf_tip",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1,
+          "event": "leaf_settle",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm4",
+        "rotate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 0.6333,
+          "event": "leaf_tip",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1,
+          "event": "leaf_settle",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm3",
+        "rotate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 0.6333,
+          "event": "leaf_tip",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1,
+          "event": "leaf_settle",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm4",
+        "rotate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 0.6333,
+          "event": "leaf_tip",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1,
+          "event": "leaf_settle",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "叶片末段的延迟极值和衰减回弹，不将全部关节补到同一时间集合"
+        }
+      ]
+    },
+    {
+      "path": [
+        "slots",
+        "head_mouth_open100%",
+        "attachment"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "在已有同槽闭嘴 region 与张嘴 mesh 之间切换；不改绑定与素材名"
+        },
+        {
+          "time": 0.1667,
+          "event": "mouth_prepare",
+          "reason": "在已有同槽闭嘴 region 与张嘴 mesh 之间切换；不改绑定与素材名"
+        },
+        {
+          "time": 0.5667,
+          "event": "bite",
+          "reason": "在已有同槽闭嘴 region 与张嘴 mesh 之间切换；不改绑定与素材名"
+        },
+        {
+          "time": 1.4,
+          "event": "end",
+          "reason": "在已有同槽闭嘴 region 与张嘴 mesh 之间切换；不改绑定与素材名"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "清除移动时的主体下沉，根部固定"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "清除移动时主体摆动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "支撑根叶恢复原位，咬击不移动根部"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target2",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "支撑根叶恢复原位，咬击不移动根部"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target3",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "支撑根叶恢复原位，咬击不移动根部"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target4",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "支撑根叶恢复原位，咬击不移动根部"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target5",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "支撑根叶恢复原位，咬击不移动根部"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target6",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "支撑根叶恢复原位，咬击不移动根部"
+        }
+      ]
+    }
+  ]
+}

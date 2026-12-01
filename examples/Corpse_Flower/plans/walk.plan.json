@@ -1,0 +1,1137 @@
+{
+  "animation": "walk",
+  "duration": 2.4,
+  "loop": true,
+  "motion_space": "in_place",
+  "events": [
+    {
+      "id": "start",
+      "time": 0,
+      "purpose": "移动初态"
+    },
+    {
+      "id": "riseA",
+      "time": 0.4,
+      "purpose": "蹬地重心抬升"
+    },
+    {
+      "id": "loadB",
+      "time": 0.8,
+      "purpose": "交替支撑重心降低"
+    },
+    {
+      "id": "riseB",
+      "time": 1.2,
+      "purpose": "蹬地重心抬升"
+    },
+    {
+      "id": "loadC",
+      "time": 1.6,
+      "purpose": "交替支撑重心降低"
+    },
+    {
+      "id": "riseC",
+      "time": 2,
+      "purpose": "蹬地重心抬升"
+    },
+    {
+      "id": "end",
+      "time": 2.4,
+      "purpose": "移动周期闭合"
+    },
+    {
+      "id": "right_swing_peak",
+      "time": 0.275,
+      "purpose": "right 根叶 swing_peak 关键事件"
+    },
+    {
+      "id": "right_contact",
+      "time": 0.55,
+      "purpose": "right 根叶 contact 关键事件"
+    },
+    {
+      "id": "center_liftoff",
+      "time": 0.8,
+      "purpose": "center 根叶 liftoff 关键事件"
+    },
+    {
+      "id": "center_swing_peak",
+      "time": 1.075,
+      "purpose": "center 根叶 swing_peak 关键事件"
+    },
+    {
+      "id": "center_contact",
+      "time": 1.35,
+      "purpose": "center 根叶 contact 关键事件"
+    },
+    {
+      "id": "left_liftoff",
+      "time": 1.6,
+      "purpose": "left 根叶 liftoff 关键事件"
+    },
+    {
+      "id": "left_swing_peak",
+      "time": 1.875,
+      "purpose": "left 根叶 swing_peak 关键事件"
+    },
+    {
+      "id": "left_contact",
+      "time": 2.15,
+      "purpose": "left 根叶 contact 关键事件"
+    }
+  ],
+  "tracks": [
+    {
+      "path": [
+        "bones",
+        "vine3g3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3f3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3b3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3c3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3h3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3i3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3j3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3d3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3e3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3k3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm4",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine3",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine1",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "vine2",
+        "translate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "保留绑定作者已有初态；收起的侧藤只设一个必要初态键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "head_mouth_open100%2",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "明确花头与唇瓣初态，避免攻击的姿态残留"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "head_mouth_open100%3",
+        "rotate"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "明确花头与唇瓣初态，避免攻击的姿态残留"
+        }
+      ]
+    },
+    {
+      "path": [
+        "slots",
+        "head_mouth_open100%",
+        "attachment"
+      ],
+      "key_budget": 1,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "用已有同槽附件表达开合，初态与恢复为闭嘴"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck",
+        "translate"
+      ],
+      "key_budget": 7,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        },
+        {
+          "time": 0.8,
+          "event": "loadB",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        },
+        {
+          "time": 1.6,
+          "event": "loadC",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "三组根叶交替抓地时主体轻微升降"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主体随支撑侧发生小幅摆动"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主体随支撑侧发生小幅摆动"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主体随支撑侧发生小幅摆动"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主体随支撑侧发生小幅摆动"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主体随支撑侧发生小幅摆动"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2b",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2c",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2d",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2e",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2f",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2g",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2h",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "body_neck2i",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "主茎关键形态转折；分段弯曲而不逐帧写键"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "head_mouth_open100%",
+        "rotate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "花头补偿部分前倾与重心摆动，持续朝前"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "花头补偿部分前倾与重心摆动，持续朝前"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "花头补偿部分前倾与重心摆动，持续朝前"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "花头补偿部分前倾与重心摆动，持续朝前"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "right_arm2",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "left_arm2",
+        "rotate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 0.4,
+          "event": "riseA",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 1.2,
+          "event": "riseB",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2,
+          "event": "riseC",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "叶片延迟极值与回弹，独立选择必要事件"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target",
+        "translate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 0.275,
+          "event": "right_swing_peak",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 0.55,
+          "event": "right_contact",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target2",
+        "translate"
+      ],
+      "key_budget": 4,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 0.275,
+          "event": "right_swing_peak",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 0.55,
+          "event": "right_contact",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target3",
+        "translate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 0.8,
+          "event": "center_liftoff",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 1.075,
+          "event": "center_swing_peak",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 1.35,
+          "event": "center_contact",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target4",
+        "translate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 0.8,
+          "event": "center_liftoff",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 1.075,
+          "event": "center_swing_peak",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 1.35,
+          "event": "center_contact",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target5",
+        "translate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 1.6,
+          "event": "left_liftoff",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 1.875,
+          "event": "left_swing_peak",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 2.15,
+          "event": "left_contact",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "仅在初态、离地、摆动最高点、接触与周期边界解算；支撑切线表达匀速后推"
+        }
+      ]
+    },
+    {
+      "path": [
+        "bones",
+        "target6",
+        "translate"
+      ],
+      "key_budget": 5,
+      "keys": [
+        {
+          "time": 0,
+          "event": "start",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 1.6,
+          "event": "left_liftoff",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 1.875,
+          "event": "left_swing_peak",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 2.15,
+          "event": "left_contact",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        },
+        {
+          "time": 2.4,
+          "event": "end",
+          "reason": "配合主支撑控制脚端方向，非逐时间步修正"
+        }
+      ]
+    }
+  ],
+  "scene_speed": 32.432432432432435,
+  "support_model": "三组底座根叶依次前送，至少两组支撑"
+}

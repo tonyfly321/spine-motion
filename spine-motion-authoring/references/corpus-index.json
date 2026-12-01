@@ -1,0 +1,3625 @@
+{
+  "summary": {
+    "files": 21,
+    "rig_files": 20,
+    "scaffolds": 1,
+    "animation_entries": 226,
+    "zero_key_animation_entries": 1,
+    "duplicate_animation_sets": []
+  },
+  "files": [
+    {
+      "file": "spine动作库训练资料/canid/skeleton.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "695987411dbb15a838a75769c9ccd877f2351735eaf93b2a1f9768da03d479b0",
+      "animation_sha256": "57b9d1ebb1f782321f9046f72dc3daee5e32fcd6bad0234f08939620c33e150b",
+      "bones": 41,
+      "slots": 8,
+      "ik": 12,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 10
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/canid/canid.atlas.txt"
+      ],
+      "animation_count": 9,
+      "animations": [
+        {
+          "name": "attack4",
+          "content_sha256": "e7edc452ff985d8135b2f67de783bba1e1854e9f7b1e531f8cbaecd8ba56054c",
+          "duration": 0.9,
+          "timelines": 117,
+          "keys": 458,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "linear": 171,
+            "stepped": 233,
+            "bezier-absolute-4": 31,
+            "bezier-absolute-8": 23
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "ff2a6ed6585cf0def1728b1cd6c999a0b6f6254b407443ff8bd3d36e33ad1831",
+          "duration": 0.6667,
+          "timelines": 123,
+          "keys": 197,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 142,
+            "bezier-absolute-4": 38,
+            "bezier-absolute-8": 5,
+            "stepped": 12
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit3",
+          "content_sha256": "9e7200d8b79642ab6573028f8410359ea98ea522c8bd320ce55b06378b84d8f6",
+          "duration": 0.4,
+          "timelines": 123,
+          "keys": 285,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "bezier-absolute-4": 29,
+            "linear": 131,
+            "stepped": 122,
+            "bezier-absolute-8": 3
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie",
+          "content_sha256": "dba12df70ebbbb8379813bcf89390077d046d39fb3cd986169d91a0477bc824a",
+          "duration": 1.3333,
+          "timelines": 113,
+          "keys": 249,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 96,
+            "linear": 122,
+            "bezier-absolute-4": 28,
+            "bezier-absolute-8": 3
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie2",
+          "content_sha256": "f29aa9222aa811eeb7b303a7060e6876bf83b172cd95f139c5f662cdab36560c",
+          "duration": 3.3333,
+          "timelines": 114,
+          "keys": 299,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 130,
+            "stepped": 112,
+            "bezier-absolute-4": 46,
+            "bezier-absolute-8": 11
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "9da7daabce36e56a808b3ad60e9c500a61a7c7eb970a067de9440d66412e5891",
+          "duration": 1.6,
+          "timelines": 42,
+          "keys": 220,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "bezier-absolute-4": 36,
+            "linear": 80,
+            "bezier-absolute-8": 68,
+            "stepped": 36
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "5573a762f3a5cbdcc4c7596233c158b6bc982dee8c8abf85cb6baef89884c64c",
+          "duration": 1.6,
+          "timelines": 42,
+          "keys": 220,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "bezier-absolute-4": 36,
+            "linear": 82,
+            "bezier-absolute-8": 66,
+            "stepped": 36
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run6",
+          "content_sha256": "09064d721824a1bbb1a4ec5ff1b632ad0b6d98c99e30e31e11c635c1109461bf",
+          "duration": 0.4,
+          "timelines": 113,
+          "keys": 419,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 177,
+            "linear": 189,
+            "bezier-absolute-4": 49,
+            "bezier-absolute-8": 4
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk3",
+          "content_sha256": "e96d2727ce3df498e4b05af3646dd8d8b5273564df615a42028e17cc84d21ca8",
+          "duration": 1.3333,
+          "timelines": 123,
+          "keys": 407,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 104,
+            "linear": 254,
+            "bezier-absolute-4": 39,
+            "bezier-absolute-8": 10
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/chicken/skeleton.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "9e087900364f7a51413808365b531c9a7230d6e394a21c94406944d2d5b98c1d",
+      "animation_sha256": "aea71bee4b992ae1519a08dc1650503ddfdb87b0b02bf6916c92883942625fe8",
+      "bones": 30,
+      "slots": 6,
+      "ik": 6,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 9
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/chicken/chicken.atlas.txt"
+      ],
+      "animation_count": 11,
+      "animations": [
+        {
+          "name": "attack",
+          "content_sha256": "d4a7a0ff1b184b4f7c0e2cd10b30a3f007ca277013c74f45736ed4a179ae3d47",
+          "duration": 0.6667,
+          "timelines": 90,
+          "keys": 205,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 134,
+            "stepped": 71
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "c73cc5b708f58fdc74e7762c1cfacb818e790871b65c8370395719dcdbc27d13",
+          "duration": 0.8333,
+          "timelines": 42,
+          "keys": 238,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 87,
+            "bezier-absolute-4": 37,
+            "linear": 96,
+            "bezier-absolute-8": 18
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "ddbc596b21cd0baaaaa1a8c87736d9ef5e924e372c1c6f244f8444f0f255f887",
+          "duration": 0.5,
+          "timelines": 44,
+          "keys": 114,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 34,
+            "linear": 54,
+            "bezier-absolute-4": 23,
+            "bezier-absolute-8": 3
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle",
+          "content_sha256": "5211fc1e03d353e183158e212ae6a16ba5beb691c43263b912bfa17293b3fb3c",
+          "duration": 1.3333,
+          "timelines": 60,
+          "keys": 132,
+          "max_keys_per_timeline": 3,
+          "curves": {
+            "stepped": 48,
+            "linear": 68,
+            "bezier-absolute-4": 14,
+            "bezier-absolute-8": 2
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle2",
+          "content_sha256": "a9ab55f3c11ad8089b7c67af72588eede66543ff983dcbf03f183631d800428c",
+          "duration": 2.6,
+          "timelines": 92,
+          "keys": 292,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 89,
+            "linear": 126,
+            "bezier-absolute-4": 52,
+            "bezier-absolute-8": 25
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "6e2b7152d52f574b90a18f3b931482b875ed19d96055dc706d168426199c985b",
+          "duration": 2.6667,
+          "timelines": 79,
+          "keys": 224,
+          "max_keys_per_timeline": 16,
+          "curves": {
+            "linear": 158,
+            "stepped": 66
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "a4ff39d3ca785bc8b8858b2dba49ce36453675c452c52cbde44ad0eee0374eeb",
+          "duration": 2.6667,
+          "timelines": 79,
+          "keys": 274,
+          "max_keys_per_timeline": 16,
+          "curves": {
+            "linear": 183,
+            "stepped": 91
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump3",
+          "content_sha256": "ae722aea32f4dc63c12fc0984701551bc55c39dd22e6f23e1d5501fa56ac03d5",
+          "duration": 2.8333,
+          "timelines": 79,
+          "keys": 347,
+          "max_keys_per_timeline": 15,
+          "curves": {
+            "linear": 184,
+            "stepped": 163
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump4",
+          "content_sha256": "cb2b1d3a116f1d5e3f83c204c3389f17b846c05a542a3f6e035624c1812d32ae",
+          "duration": 2.5667,
+          "timelines": 80,
+          "keys": 327,
+          "max_keys_per_timeline": 13,
+          "curves": {
+            "linear": 168,
+            "stepped": 159
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run",
+          "content_sha256": "1bfb95147d535c9a447063ee80d2b237b49bf9bbf095b3f1070bd27a4c741674",
+          "duration": 0.6667,
+          "timelines": 90,
+          "keys": 292,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 88,
+            "linear": 156,
+            "bezier-absolute-4": 39,
+            "bezier-absolute-8": 9
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "9b6ee7377c4d643cf3e9f8bb2b3c8e94ff8f558095ba7269d41fe7444ddad29e",
+          "duration": 1.6667,
+          "timelines": 92,
+          "keys": 288,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 94,
+            "linear": 136,
+            "bezier-absolute-8": 42,
+            "bezier-absolute-4": 16
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/cow/image(17)/poultry_cattle.json",
+      "kind": "scaffold",
+      "version": "unknown",
+      "converted": false,
+      "file_sha256": "3288f1afe8a41818c4ed4e0d6ace63bf0f90d53b3bc659247ead7948acf94e16",
+      "animation_sha256": "aaf7aa8d1853738772150b5606fe434c5a321c23337eee8324e1b3cbf7a66ddd",
+      "bones": 1,
+      "slots": 10,
+      "ik": 0,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "region": 10
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/cow/image(17)/cow.atlas.txt"
+      ],
+      "animation_count": 1,
+      "animations": [
+        {
+          "name": "animation",
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "duration": 0,
+          "timelines": 0,
+          "keys": 0,
+          "max_keys_per_timeline": 0,
+          "curves": {},
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": [
+        "animation"
+      ]
+    },
+    {
+      "file": "spine动作库训练资料/cow/image(17)/skeleton.json",
+      "kind": "rig",
+      "version": "3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "6abc5750f3fa8d48bf13050a38b94b1e79b192667d1c77410f11a9d9fe150e0d",
+      "animation_sha256": "ab70981383333ddb8c07f653ed900cb585f3a0d77cecd3f473811a1be7ab2d2b",
+      "bones": 48,
+      "slots": 7,
+      "ik": 10,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 10
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/cow/image(17)/cow.atlas.txt"
+      ],
+      "animation_count": 8,
+      "animations": [
+        {
+          "name": "atack",
+          "content_sha256": "4f1f6794415448c7cb32667592595fa1ad8f42d31218962de286a3bc1ad84b22",
+          "duration": 0.5,
+          "timelines": 146,
+          "keys": 352,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 127,
+            "linear": 225
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "atack2",
+          "content_sha256": "3c1823ff1b3cdc1dfe2c24ad7aab6571079b56f77b47a7f1764f374369bece88",
+          "duration": 0.4333,
+          "timelines": 147,
+          "keys": 334,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 126,
+            "linear": 208
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "ca5ea068d38cb04d021a10b174ed39f5bf9e19fa25edf5f85fe0c81c4d674b53",
+          "duration": 0.5,
+          "timelines": 145,
+          "keys": 226,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 195,
+            "stepped": 31
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hurt",
+          "content_sha256": "98874c18f03deb610cbb931a5e75d171c405334e3f7befde1b12ab9428d429f9",
+          "duration": 0.2667,
+          "timelines": 194,
+          "keys": 272,
+          "max_keys_per_timeline": 3,
+          "curves": {
+            "linear": 235,
+            "stepped": 37
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie",
+          "content_sha256": "7f787da9bce44c0166600b4c4484e25087e748940876b37d6c2d45870b24e7a8",
+          "duration": 1.3333,
+          "timelines": 146,
+          "keys": 349,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 146,
+            "linear": 203
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie2",
+          "content_sha256": "93f86e4fa47f8611b1fd020f338f7abfdacaaae9479301f44ddfe4bab890b5f4",
+          "duration": 3.1333,
+          "timelines": 146,
+          "keys": 507,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 258,
+            "linear": 249
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run6",
+          "content_sha256": "f22399a9799e1cd14e5ea332a5d70ae4e60c2bfcab379b33793e0ec2e604e7ad",
+          "duration": 0.6667,
+          "timelines": 147,
+          "keys": 395,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "linear": 288,
+            "stepped": 107
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk7",
+          "content_sha256": "8a1664bccb99b9413e4ab2677c279fbfcbc1ae279c47fd5fda6702c60367f948",
+          "duration": 2,
+          "timelines": 144,
+          "keys": 373,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 119,
+            "linear": 254
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/cow/skeleton.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "4c2befe1160ab38bf1e233474aaa59beac1dd67e5ff717e19451cca5557a96db",
+      "animation_sha256": "5822942f910c90cb7ab9bc27aaee3c59a71717aaf453dde179727c376e9086ef",
+      "bones": 48,
+      "slots": 7,
+      "ik": 10,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 10
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/cow/cow11.3.atlas.txt"
+      ],
+      "animation_count": 10,
+      "animations": [
+        {
+          "name": "atack",
+          "content_sha256": "10bcc193a7443b17f2be66a212bfd4dbcb10c48538a35c57a33dc1112d87ac71",
+          "duration": 0.5,
+          "timelines": 146,
+          "keys": 352,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 127,
+            "linear": 192,
+            "bezier-absolute-4": 23,
+            "bezier-absolute-8": 10
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "atack2",
+          "content_sha256": "1f9e5b364973d7668bb0048fc3da77fcbc492c2cd3bc5319f73747775860ddc0",
+          "duration": 0.4333,
+          "timelines": 147,
+          "keys": 334,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 126,
+            "linear": 175,
+            "bezier-absolute-4": 33
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "a80c60c1535fb334bda666df86ea1d776476b3dd506a150bb0707b6fc79fa2c0",
+          "duration": 0.5,
+          "timelines": 145,
+          "keys": 226,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 195,
+            "stepped": 31
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hurt",
+          "content_sha256": "3d63d5c806adcff64c43713d5cd475768d55cb184891d5e9e00f28a498c45668",
+          "duration": 0.2667,
+          "timelines": 194,
+          "keys": 272,
+          "max_keys_per_timeline": 3,
+          "curves": {
+            "linear": 197,
+            "bezier-absolute-4": 36,
+            "bezier-absolute-8": 2,
+            "stepped": 37
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie",
+          "content_sha256": "25d642e79f9437dcf02f9ef33797f28d762987c3cdf7a5e71e075bc3dbe535e3",
+          "duration": 1.3333,
+          "timelines": 146,
+          "keys": 349,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 146,
+            "linear": 148,
+            "bezier-absolute-4": 47,
+            "bezier-absolute-8": 8
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie2",
+          "content_sha256": "78e26a87cab7b530d41f4bee04e17725c6517d06d972e809a927287236d9f001",
+          "duration": 3.1333,
+          "timelines": 146,
+          "keys": 507,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 258,
+            "linear": 216,
+            "bezier-absolute-4": 21,
+            "bezier-absolute-8": 12
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "ac2da96428696e5a1a09dc14dc3c70367f26116d787efaf7b5da153f5c2ef8af",
+          "duration": 1.5,
+          "timelines": 64,
+          "keys": 302,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "bezier-absolute-4": 94,
+            "linear": 82,
+            "bezier-absolute-8": 57,
+            "stepped": 69
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "05d715c55bd4b1d280311db106a0a0d98f9b4668e548c39a4dc461fb463d442c",
+          "duration": 1.5,
+          "timelines": 64,
+          "keys": 302,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "bezier-absolute-4": 94,
+            "linear": 84,
+            "bezier-absolute-8": 55,
+            "stepped": 69
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run6",
+          "content_sha256": "29110bf937c5b25cd70be33482770ee92a40be18e140f1a2146d727c4309761b",
+          "duration": 0.6667,
+          "timelines": 147,
+          "keys": 395,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "bezier-absolute-4": 31,
+            "linear": 251,
+            "bezier-absolute-8": 6,
+            "stepped": 107
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk7",
+          "content_sha256": "d49a2ebcaf786c81fbf288e664b4be7ecb2b9a3b172a5ccd85dde0cb158f4e4b",
+          "duration": 2,
+          "timelines": 146,
+          "keys": 385,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 119,
+            "linear": 222,
+            "bezier-absolute-4": 34,
+            "bezier-absolute-8": 10
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/dragon/dragon/dragon.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "f3e3fd285f0735e3c5336036cd1dcbab1d32c6f3ff5605edcf57fb60a969d0c4",
+      "animation_sha256": "5f9c3d8317f07efd434d1f268924c4b7a1f9502ca9eda384f102d2cca8a04a28",
+      "bones": 65,
+      "slots": 10,
+      "ik": 10,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 13,
+        "linkedmesh": 1
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/dragon/dragon/dragon.atlas.txt"
+      ],
+      "animation_count": 14,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "15069ecdb737725467d1b5ac779a4fbdfc859a3d645b7cc06916b22a05b09036",
+          "duration": 1.3333,
+          "timelines": 35,
+          "keys": 161,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 68,
+            "bezier-absolute-4": 90,
+            "stepped": 2,
+            "bezier-absolute-8": 1
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack_02",
+          "content_sha256": "9704c370cf4fdcfd7934ee6ebc50782d5cd52ee4cdc193bb0df863e7fb7a36b8",
+          "duration": 2.3333,
+          "timelines": 50,
+          "keys": 316,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "linear": 261,
+            "bezier-absolute-4": 51,
+            "stepped": 4
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "5233b24d3cfdbf9e1a4a84a78388607c419b283501140484c8a296c034b183fa",
+          "duration": 0.8,
+          "timelines": 57,
+          "keys": 203,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 129,
+            "bezier-absolute-4": 71,
+            "bezier-absolute-8": 3
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "flying_move",
+          "content_sha256": "0806fcd52117cc2abaa3ea6fc1d37face8f6b220eac8e5a63bd71cac4c7da585",
+          "duration": 0.6667,
+          "timelines": 193,
+          "keys": 457,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 200,
+            "stepped": 175,
+            "bezier-absolute-8": 24,
+            "bezier-absolute-4": 58
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "flying_move2",
+          "content_sha256": "3d52fe6c7a583af51ffa3130ab18c1192169611aacfd60dba9bacdef4658e1e5",
+          "duration": 0.6667,
+          "timelines": 193,
+          "keys": 491,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 202,
+            "stepped": 198,
+            "bezier-absolute-8": 26,
+            "bezier-absolute-4": 65
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "fly_attack",
+          "content_sha256": "0806fcd52117cc2abaa3ea6fc1d37face8f6b220eac8e5a63bd71cac4c7da585",
+          "duration": 0.6667,
+          "timelines": 193,
+          "keys": 457,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 200,
+            "stepped": 175,
+            "bezier-absolute-8": 24,
+            "bezier-absolute-4": 58
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "fly_idle",
+          "content_sha256": "7adfc97cc15405c6acfe938ac0bdb2cae117a2beab6b099e8ce85c914aad95af",
+          "duration": 1,
+          "timelines": 198,
+          "keys": 496,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 285,
+            "stepped": 148,
+            "bezier-absolute-4": 53,
+            "bezier-absolute-8": 10
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "fly_idle2",
+          "content_sha256": "ea5140e83b59329259ad6126e3c52e720cd9d9ce1a8bcf3b5549abc188e577b9",
+          "duration": 1,
+          "timelines": 198,
+          "keys": 496,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 285,
+            "stepped": 148,
+            "bezier-absolute-4": 53,
+            "bezier-absolute-8": 10
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "fly_Takeoff",
+          "content_sha256": "0806fcd52117cc2abaa3ea6fc1d37face8f6b220eac8e5a63bd71cac4c7da585",
+          "duration": 0.6667,
+          "timelines": 193,
+          "keys": 457,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 200,
+            "stepped": 175,
+            "bezier-absolute-8": 24,
+            "bezier-absolute-4": 58
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "b25085f31de5c493fbb3dc4ba21016cdecb11fae889692ccb78dc2e0b394e81d",
+          "duration": 0.5,
+          "timelines": 47,
+          "keys": 163,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 104,
+            "bezier-absolute-4": 59
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "ac1ffc95eab9b6371e7d678a8d5ac8cdfea302921853a94af4d92dbdecac87db",
+          "duration": 2,
+          "timelines": 48,
+          "keys": 137,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 48,
+            "bezier-absolute-4": 83,
+            "bezier-absolute-8": 6
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump_01",
+          "content_sha256": "7509bc98eefdd0b4ffa3e8f9ad8c54ba099926ec37abb1e8c2eaa6444de1045f",
+          "duration": 1.7,
+          "timelines": 134,
+          "keys": 447,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "linear": 178,
+            "stepped": 120,
+            "bezier-absolute-4": 144,
+            "bezier-absolute-8": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "44bcfa657b56d68586921aabeb7adf4d8bb281094f85af60e138e896a76e2a60",
+          "duration": 0.6667,
+          "timelines": 196,
+          "keys": 501,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 301,
+            "stepped": 152,
+            "bezier-absolute-4": 46,
+            "bezier-absolute-8": 2
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "117e51cc46f9657c60b2309e7d20009c96c8da8c953e55ff70ed1d8938c47974",
+          "duration": 2,
+          "timelines": 53,
+          "keys": 222,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 113,
+            "bezier-absolute-4": 96,
+            "bezier-absolute-8": 13
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [
+        [
+          "flying_move",
+          "fly_attack",
+          "fly_Takeoff"
+        ]
+      ],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/flight_type/flight_type.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "e54226cf95135821529592a8299629ef8e7a003035ab52dd7696ad3415c3820b",
+      "animation_sha256": "3558efc1c696bba30f1477b8d0a8c0ff18efc030b88e01d59edb8cdfe8f7633a",
+      "bones": 43,
+      "slots": 10,
+      "ik": 0,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 11
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/flight_type/flight_type.atlas.txt"
+      ],
+      "animation_count": 7,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "4b4abaac418304e8a153d63b7e686f6a80752192f53ef3c02961fb459873540b",
+          "duration": 0.8333,
+          "timelines": 31,
+          "keys": 129,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 85,
+            "stepped": 16,
+            "bezier-absolute-8": 6,
+            "bezier-absolute-4": 22
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die5",
+          "content_sha256": "ef39988a767ab83bd138a06cd5df4f68d96cf64ebc2d285f313311a247748629",
+          "duration": 1,
+          "timelines": 124,
+          "keys": 288,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 253,
+            "stepped": 30,
+            "bezier-absolute-4": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "8eb2c7494be83db02209911089499001542cc52a2449980b3308a51bdd348a5c",
+          "duration": 0.2,
+          "timelines": 5,
+          "keys": 17,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 9,
+            "bezier-absolute-4": 8
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "9e24bdd36d9c4fd857ff3c76cdfbc3eda89de59d073f3ff7a941697e32e2c1cf",
+          "duration": 2,
+          "timelines": 38,
+          "keys": 205,
+          "max_keys_per_timeline": 11,
+          "curves": {
+            "bezier-absolute-8": 4,
+            "linear": 92,
+            "stepped": 24,
+            "bezier-absolute-4": 85
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump4",
+          "content_sha256": "fd27234c9f08c361c65c320d578e0c4cb5eaa899830eb6d051aac291b70b3465",
+          "duration": 0.6667,
+          "timelines": 127,
+          "keys": 544,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 234,
+            "linear": 267,
+            "bezier-absolute-8": 3,
+            "bezier-absolute-4": 40
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "d102b5658cd213aae8f612c8917f37f5188e1d24d7b8d0e71eceb41046cced5b",
+          "duration": 0.9667,
+          "timelines": 55,
+          "keys": 270,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 142,
+            "stepped": 40,
+            "bezier-absolute-8": 9,
+            "bezier-absolute-4": 79
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "83e9a029e30b6956ad586dd6b95bc54e6f13a924b3e13404ac1f30692974fc40",
+          "duration": 1.6,
+          "timelines": 55,
+          "keys": 327,
+          "max_keys_per_timeline": 15,
+          "curves": {
+            "linear": 173,
+            "stepped": 78,
+            "bezier-absolute-8": 3,
+            "bezier-absolute-4": 73
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/ghost/ghost.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "cefddba5c411a5f1d96a8e7fcbf27d67f9324f267043e0f5bb4c41cd5b061b72",
+      "animation_sha256": "04b9daafd3428dae8a379ee0ffbba71842e175672441497ae4df947807e6df00",
+      "bones": 34,
+      "slots": 6,
+      "ik": 0,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 6
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/ghost/ghost.atlas.txt"
+      ],
+      "animation_count": 14,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "635d526a01ceead66804de92f98383a20f4fb1a32d4c68b4678175fff2c1ef5b",
+          "duration": 1.0333,
+          "timelines": 78,
+          "keys": 247,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 78,
+            "stepped": 16,
+            "bezier-absolute-4": 130,
+            "bezier-absolute-8": 23
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "a6f96b0ad514b471e5958c613c50f8c11c96ec4f744ff473bb747cfbed667c95",
+          "duration": 1,
+          "timelines": 102,
+          "keys": 239,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 102,
+            "bezier-absolute-4": 77,
+            "stepped": 45,
+            "bezier-absolute-8": 15
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die2",
+          "content_sha256": "9233f691bf9da39f4e25678fc127f6bba5a4dee926b9283e452d00e23c075f6c",
+          "duration": 1.7667,
+          "timelines": 106,
+          "keys": 305,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "bezier-absolute-16": 4,
+            "linear": 106,
+            "bezier-absolute-4": 115,
+            "stepped": 51,
+            "bezier-absolute-8": 29
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die3",
+          "content_sha256": "8053951b37dbb66a8ddfcf5c61b1babfe3b37caceac08604780ae63c992d03b0",
+          "duration": 1.7667,
+          "timelines": 106,
+          "keys": 237,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "bezier-absolute-16": 4,
+            "linear": 120,
+            "bezier-absolute-4": 90,
+            "bezier-absolute-8": 16,
+            "stepped": 7
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit2",
+          "content_sha256": "6a4f778f4fefc90a51e8e7b0ae6db9101dcc51c7e8566ca570127fba564f6518",
+          "duration": 0.5667,
+          "timelines": 103,
+          "keys": 261,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 70,
+            "linear": 103,
+            "bezier-absolute-4": 81,
+            "bezier-absolute-8": 7
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit3",
+          "content_sha256": "4f9c39206ae5ff332b490bd3dbe014ad64aff7f8b568a9af62df4cd6f757fc9d",
+          "duration": 0.6,
+          "timelines": 107,
+          "keys": 273,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 115,
+            "stepped": 70,
+            "bezier-absolute-4": 81,
+            "bezier-absolute-8": 7
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit4",
+          "content_sha256": "432c8d694a9b268402787b9768b9e7282019bc5269f4a587cf67a31775ec3283",
+          "duration": 0.6,
+          "timelines": 107,
+          "keys": 277,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 115,
+            "stepped": 74,
+            "bezier-absolute-4": 81,
+            "bezier-absolute-8": 7
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "b1025a2a488941f962dcb36609e3af87661bc1f640e9b6cbf92e14a384d0a981",
+          "duration": 0.2,
+          "timelines": 56,
+          "keys": 95,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 59,
+            "bezier-absolute-4": 36
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "78959b496032d27c97f8adfe13ebb6a08871c90e28b36ba6d53d381a8a580818",
+          "duration": 1.3333,
+          "timelines": 76,
+          "keys": 167,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 76,
+            "bezier-absolute-8": 20,
+            "bezier-absolute-4": 71
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_02",
+          "content_sha256": "bcefd8730044fdfe26f7ac4e0b9c11586c46f135cbaab0ff3150e9ecf52caf8a",
+          "duration": 1.3333,
+          "timelines": 76,
+          "keys": 164,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 76,
+            "bezier-absolute-8": 20,
+            "bezier-absolute-4": 68
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "a9798725baeb48914816794f8f4b320e08d646ba03b7e09a2804038e9b3f2b5c",
+          "duration": 1.3333,
+          "timelines": 103,
+          "keys": 359,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 85,
+            "linear": 132,
+            "bezier-absolute-4": 99,
+            "bezier-absolute-8": 43
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "94dc3fe423ecef5a14fdaba5e6ee3e9d64fcabcf7afffbf4c650d1ffe993020a",
+          "duration": 1.3333,
+          "timelines": 103,
+          "keys": 359,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 85,
+            "linear": 132,
+            "bezier-absolute-4": 99,
+            "bezier-absolute-8": 43
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "efa4a1b0a6bf920dccb570017e6550826b09101890c00b2c2f64f942700cd93b",
+          "duration": 0.5333,
+          "timelines": 76,
+          "keys": 163,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 76,
+            "bezier-absolute-8": 20,
+            "bezier-absolute-4": 67
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "fffb7dafbbe62c8931da33b28ac634a8f92bf481423e60f41ef6d87fa2c56f6b",
+          "duration": 0.8,
+          "timelines": 76,
+          "keys": 163,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 76,
+            "bezier-absolute-8": 20,
+            "bezier-absolute-4": 67
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/hen/skeleton.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "c16d1f3699f551244aaa1cac0ec8a461a6914688cefa14f019f51fe87c5478a4",
+      "animation_sha256": "d4a4d9d7a7159a3388083b7446b033cdba1296abb0793a8c5972ae52908ee906",
+      "bones": 30,
+      "slots": 6,
+      "ik": 6,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 9
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/hen/hen.atlas.txt"
+      ],
+      "animation_count": 7,
+      "animations": [
+        {
+          "name": "attack",
+          "content_sha256": "bee9711d3d027bb3c69b001223c6ab323e8f58eede07aba88f03f6341bf6b3ed",
+          "duration": 0.6667,
+          "timelines": 90,
+          "keys": 205,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 134,
+            "stepped": 71
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "2f5f4ac3ab530323f5473bc88291dd7099cd371ccd15fadd3d6cde7417f3b1a9",
+          "duration": 0.8333,
+          "timelines": 42,
+          "keys": 238,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 87,
+            "bezier-absolute-4": 37,
+            "linear": 96,
+            "bezier-absolute-8": 18
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "d08b9e11c87806271ccb0eeaf87f27c8c3034472e66020768a34830234a037f4",
+          "duration": 0.5,
+          "timelines": 44,
+          "keys": 114,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 34,
+            "linear": 54,
+            "bezier-absolute-4": 23,
+            "bezier-absolute-8": 3
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle",
+          "content_sha256": "b4afc42d4012dac4b774dcc4722843ef2aced19a80b67b3f74eb2e280e9d9800",
+          "duration": 1.3333,
+          "timelines": 60,
+          "keys": 132,
+          "max_keys_per_timeline": 3,
+          "curves": {
+            "stepped": 48,
+            "linear": 68,
+            "bezier-absolute-4": 14,
+            "bezier-absolute-8": 2
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle2",
+          "content_sha256": "c82dfe3b6bb78e158f6058a6476a0a178d63d7fb2d485d273a953027807971cc",
+          "duration": 2.6,
+          "timelines": 91,
+          "keys": 290,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 88,
+            "linear": 125,
+            "bezier-absolute-4": 52,
+            "bezier-absolute-8": 25
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run",
+          "content_sha256": "21ab0ac564ceba0effd65754cec95fa397c57a6d8196d44579f789f2fb37774d",
+          "duration": 0.6667,
+          "timelines": 90,
+          "keys": 292,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 88,
+            "linear": 156,
+            "bezier-absolute-4": 39,
+            "bezier-absolute-8": 9
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "396b11f04f7139df2709d764e28b8af4c5d5c8673c4347e7fad672854a4ce8b9",
+          "duration": 1.6667,
+          "timelines": 92,
+          "keys": 287,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 94,
+            "linear": 135,
+            "bezier-absolute-8": 42,
+            "bezier-absolute-4": 16
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/malphite/malphite.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "3d88e588d0628536e7a0902dfce5e8538233d3e55d68e26a3a26446738907690",
+      "animation_sha256": "70b9b24ae544bfbbf360da4df11ec5db1e9e44894897d63aeefa807a3339c814",
+      "bones": 18,
+      "slots": 23,
+      "ik": 4,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 8,
+        "region": 15
+      },
+      "atlas_candidates": [],
+      "animation_count": 9,
+      "animations": [
+        {
+          "name": "bigskill",
+          "content_sha256": "05db793704930500cd0503508ead41ed7c093659e69dfd883452d847988a0ab5",
+          "duration": 1.8,
+          "timelines": 23,
+          "keys": 119,
+          "max_keys_per_timeline": 11,
+          "curves": {
+            "linear": 97,
+            "stepped": 17,
+            "bezier-absolute-4": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "d16b12b8fe3c3e7eb0cbef305585892814208a1e1e8ba504be3c60b6d91c0423",
+          "duration": 0.9333,
+          "timelines": 13,
+          "keys": 58,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "linear": 49,
+            "stepped": 1,
+            "bezier-absolute-4": 8
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "022de17e8af6cedd0377e3a8c74be01edcf5bb7fa2166a43e68a2e05ea38c101",
+          "duration": 0.6333,
+          "timelines": 11,
+          "keys": 42,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 37,
+            "bezier-absolute-4": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle",
+          "content_sha256": "44545fbfcd3aa2666a2932ea0c96999989ac80ff37577bba72eb4e8235c0359c",
+          "duration": 2,
+          "timelines": 10,
+          "keys": 29,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 13,
+            "bezier-absolute-8": 1,
+            "bezier-absolute-4": 15
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "ef262cad2e9215b16863eec1d9dc3295d8f2be81921a70f6e6c9a1769b3d8d13",
+          "duration": 1.5333,
+          "timelines": 69,
+          "keys": 212,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 72,
+            "linear": 133,
+            "bezier-absolute-8": 2,
+            "bezier-absolute-4": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump-beifen",
+          "content_sha256": "f6a506680562122f4551d85512565ce5d227ae5836f3a6452ba77e844d032907",
+          "duration": 1.5333,
+          "timelines": 68,
+          "keys": 208,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 72,
+            "linear": 129,
+            "bezier-absolute-8": 2,
+            "bezier-absolute-4": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "noratt",
+          "content_sha256": "32da980dc6baf6191427aa06fbc14ac1453df5565ad5785bcfb17864f2bc4636",
+          "duration": 1.3667,
+          "timelines": 20,
+          "keys": 60,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 53,
+            "bezier-absolute-4": 6,
+            "stepped": 1
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run-new",
+          "content_sha256": "33e83e072c1f50cb8745f9aa99f7fc2b570c8a008822d442d65a9b9c0f7e0c5f",
+          "duration": 1.5,
+          "timelines": 72,
+          "keys": 249,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 115,
+            "linear": 119,
+            "bezier-absolute-8": 11,
+            "bezier-absolute-4": 4
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "3564d940587082813cdb9b5476202016d5e19c2def46dbb39f146dbf897f10f9",
+          "duration": 2,
+          "timelines": 17,
+          "keys": 85,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 53,
+            "bezier-absolute-8": 17,
+            "bezier-absolute-4": 15
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/pig/pig.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "c48ad666cfcf3e5af01d3965cd4d0df3a10aee6c7cbc705f63d97e25a65f0cde",
+      "animation_sha256": "dce10a0567960d59a485c4f0eb8bae5a23771e1807213e6e2ce131c0cf481e73",
+      "bones": 33,
+      "slots": 7,
+      "ik": 10,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 7,
+        "region": 1
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/pig/pig.atlas.txt"
+      ],
+      "animation_count": 9,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "5c9068abe496a8e40a0075d892432fff8c65c35bea7fcaea35e75c598a656c6f",
+          "duration": 0.5,
+          "timelines": 101,
+          "keys": 215,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 122,
+            "stepped": 93
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "eca78591d2e6910eabbbadc018b2a0dad076ab47f8832014cc77044a962c8df4",
+          "duration": 0.8,
+          "timelines": 61,
+          "keys": 255,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 140,
+            "linear": 115
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "40ba4b34b94ba183cabf66b49cf7059dda36d0dc6edb6e55c943719c8e59ddad",
+          "duration": 0.3333,
+          "timelines": 96,
+          "keys": 202,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 87,
+            "linear": 115
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "3a54b69133555fb317710c6973265384f1d8f09e41fb07a20a21ff5ca6d61668",
+          "duration": 1.3333,
+          "timelines": 30,
+          "keys": 73,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 21,
+            "linear": 52
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_02",
+          "content_sha256": "03c618a34c742a87daf44a39a733625f29e84565a962a7e59b01a07f1745e2aa",
+          "duration": 2.6333,
+          "timelines": 30,
+          "keys": 110,
+          "max_keys_per_timeline": 16,
+          "curves": {
+            "stepped": 45,
+            "linear": 65
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "21e5daf6a9510707f3706de72fe21c38aaa4685ee015e205a6388882bf84cfda",
+          "duration": 1,
+          "timelines": 96,
+          "keys": 238,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 140,
+            "stepped": 98
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "ab710466a34f09277ef0de1ab96b28bc6110e13f2ac9ecee83da702aad2b9b14",
+          "duration": 1.1333,
+          "timelines": 94,
+          "keys": 243,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 91,
+            "linear": 118,
+            "bezier-absolute-4": 22,
+            "bezier-absolute-8": 12
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "caf656242798c0289c1c20bbbd3810786f4cba088199e8d25242b74a8e1cccf9",
+          "duration": 0.6667,
+          "timelines": 27,
+          "keys": 116,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 107,
+            "stepped": 9
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "e2a7d4a356eee54b761c7a427824650290d850044d98bdd06cf97531a44fc6d5",
+          "duration": 1.3333,
+          "timelines": 96,
+          "keys": 260,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 77,
+            "linear": 183
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/slime/slime.json",
+      "kind": "rig",
+      "version": "4.1.24",
+      "converted": false,
+      "file_sha256": "94f3316a19b72f64393d8ee644daaa5ff57e342a38f6ebf4b5630211a7272c96",
+      "animation_sha256": "43e561d5112741800db80cf079ac8495b36105e503eba2491632566ef83c5b39",
+      "bones": 37,
+      "slots": 7,
+      "ik": 0,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "list",
+      "attachments_by_type": {
+        "mesh": 8
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/slime/slime.atlas.txt"
+      ],
+      "animation_count": 7,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "54e74dd0e1c28178d38a3a5af5ef5026ac00ea8b43bfc417cfe4527a3559bc9b",
+          "duration": 1.1333,
+          "timelines": 42,
+          "keys": 171,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "bezier-absolute-4": 74,
+            "linear": 53,
+            "bezier-absolute-8": 37,
+            "stepped": 7
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "2537cf14d0eaa6d3136f2bb7338745dd8fd141cc4332f75d47a6c26acb93eeb7",
+          "duration": 1,
+          "timelines": 28,
+          "keys": 77,
+          "max_keys_per_timeline": 3,
+          "curves": {
+            "linear": 29,
+            "bezier-absolute-8": 24,
+            "bezier-absolute-4": 24
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "4641aa632deb7cbc83dc84a6e86256ae3101c98858053e20bf15053c1e96b38f",
+          "duration": 0.3333,
+          "timelines": 32,
+          "keys": 162,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "bezier-absolute-8": 62,
+            "linear": 32,
+            "stepped": 4,
+            "bezier-absolute-4": 64
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "5b63c12445df144a45e8c19443968c497dcdd0ef0fd7d171949891c1339a1f18",
+          "duration": 0.6667,
+          "timelines": 14,
+          "keys": 44,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "bezier-absolute-8": 13,
+            "linear": 14,
+            "bezier-absolute-4": 17
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump_01",
+          "content_sha256": "1b1f59d90afd67efd52dd17a3a35ee7f654baf2aa93fcc99e9b717583bda6efa",
+          "duration": 2.1,
+          "timelines": 112,
+          "keys": 356,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 67,
+            "linear": 114,
+            "bezier-absolute-8": 95,
+            "bezier-absolute-4": 80
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "cbd07f5eba99fa98394b7a8c8a425cbb48be734c5f735a996408f818afd616ea",
+          "duration": 0.5333,
+          "timelines": 37,
+          "keys": 115,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "bezier-absolute-8": 17,
+            "linear": 43,
+            "bezier-absolute-4": 55
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "56c86aeea24961633ebfa8adbeaaf28fe457a7536f18b8c3ee62d8385e727846",
+          "duration": 1,
+          "timelines": 37,
+          "keys": 115,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "bezier-absolute-8": 17,
+            "linear": 43,
+            "bezier-absolute-4": 55
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/tetrapods_artiodactyla/tetrapods_artiodactyla_1.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "0f0a56b1f44218a15e5c9f0246ed981696b70bf3869a90371483d82baa37854b",
+      "animation_sha256": "bc4b78cdaac4c683be069247dc4e0b8c5ca0d6f1aa612a6ce65495f9fd1f2b64",
+      "bones": 39,
+      "slots": 24,
+      "ik": 8,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "region": 7,
+        "mesh": 17
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/tetrapods_artiodactyla/tetrapods_artiodactyla_1.atlas.txt"
+      ],
+      "animation_count": 9,
+      "animations": [
+        {
+          "name": "atk",
+          "content_sha256": "7891d6622344e6af6bca27465ad147072ad73ea5e0fdb1b21e7b6da6315975dc",
+          "duration": 0.8,
+          "timelines": 7,
+          "keys": 27,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 22,
+            "stepped": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "6e9bd74832b55af39ebcc8ce3d99c63c307f88d12ed61db9927b593554023e64",
+          "duration": 0.5,
+          "timelines": 18,
+          "keys": 54,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 45,
+            "stepped": 9
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "82e204cb37330b9be77ef240ddef38a1d8205a34ade82311c2af16be42816278",
+          "duration": 0.3333,
+          "timelines": 93,
+          "keys": 207,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 77,
+            "linear": 130
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jifei",
+          "content_sha256": "0eaa0d9012e6226c555bb43f0989cb90acf2761263702dafde3f1bbfd10d4c1c",
+          "duration": 0.2,
+          "timelines": 1,
+          "keys": 5,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 5
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "e1b69e0bc4bd80790ab2b107a4d17abe703e0b4794fb6ef6cc3afc9c65d6b017",
+          "duration": 2,
+          "timelines": 23,
+          "keys": 156,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 30,
+            "linear": 126
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run",
+          "content_sha256": "8fa879a886bbd0bdc4fd63519bf69935d46058f939fbb2a825bc6da376a9fd29",
+          "duration": 0.8,
+          "timelines": 15,
+          "keys": 75,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 75
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "std",
+          "content_sha256": "1af40fa9cec8f2d57bbda052fd5b68eaf63a1f35dfea2a9b409af7da4a248e19",
+          "duration": 1.2,
+          "timelines": 9,
+          "keys": 28,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 28
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "std2",
+          "content_sha256": "d7e25ab938512505c216b45284791b89f7344aa67733e14df26657ab4b8415c6",
+          "duration": 1.2,
+          "timelines": 10,
+          "keys": 29,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 29
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "8b3d2af47b604e339942d5c18f6ae308d352ae47be6c8f93630606522c23e1d5",
+          "duration": 2,
+          "timelines": 17,
+          "keys": 79,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 78,
+            "stepped": 1
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/tetrapods_felidae/tetrapods_felidae1.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "d2b6e5d072ef47561f36e734aca352dc5bb6a4f3f02965f2e30690ca53251673",
+      "animation_sha256": "5ebb8a7f8812e301cd89eeacd3ed632b08484da1869b1f74e375730095ea87a3",
+      "bones": 44,
+      "slots": 8,
+      "ik": 10,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 9
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/tetrapods_felidae/tetrapods_felidae1.atlas"
+      ],
+      "animation_count": 10,
+      "animations": [
+        {
+          "name": "0",
+          "content_sha256": "993f62efdc05293945f96381f0dfd5633e2dac92cad317b0f028ffff550af885",
+          "duration": 0,
+          "timelines": 88,
+          "keys": 88,
+          "max_keys_per_timeline": 1,
+          "curves": {
+            "linear": 88
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack_01",
+          "content_sha256": "16a2ece1aed53283cbf5f2dba89d2d60f961e3ed38756adf3ae15cf668667bc4",
+          "duration": 0.5333,
+          "timelines": 45,
+          "keys": 143,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 132,
+            "stepped": 11
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack_02",
+          "content_sha256": "320bf4ff16987df1e4cf706beda2b4337b8a07628d469390384a199878e33f79",
+          "duration": 0.8667,
+          "timelines": 40,
+          "keys": 119,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 117,
+            "stepped": 2
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "5b311ff43461453e67e6afbd630fd18d67789f25bae4d16a9c2e8c8f53f2a93c",
+          "duration": 0.6,
+          "timelines": 43,
+          "keys": 116,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 112,
+            "stepped": 4
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "682cdc6b328549064f84788d09351f406ecfe4a184e00e9ce38870bbd5158db3",
+          "duration": 0.5333,
+          "timelines": 41,
+          "keys": 119,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 119
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "524f47b6fa171b12807ef77b93561e8e71b6f1f254518f98374fdd7a3b62e26a",
+          "duration": 2,
+          "timelines": 26,
+          "keys": 80,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 80
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump4",
+          "content_sha256": "46e21259e5b3c5fc973edded2130b5011d7038302d527dc360189e56f75f0bbf",
+          "duration": 0.9,
+          "timelines": 92,
+          "keys": 467,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 194,
+            "linear": 273
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump5",
+          "content_sha256": "e296ebe29c34556c5db5b5fc27b6ce43559379bc2af6186141a050605872235d",
+          "duration": 0.9,
+          "timelines": 92,
+          "keys": 466,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 193,
+            "linear": 273
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run",
+          "content_sha256": "fbbaf3ba66c8e4660b6402e68e887d1479f1afbcb7414fd7a1b73d4da5c7fb8d",
+          "duration": 0.5333,
+          "timelines": 133,
+          "keys": 406,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 95,
+            "linear": 311
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "937ad90bf4346a02812fe61e18563848d2bb330337564ab0ab2344bdbb497b32",
+          "duration": 1.6667,
+          "timelines": 33,
+          "keys": 120,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 120
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/turtles/turtles.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "03e0f04186aaa1886efe454699890e126bd28b4bdfd1c9abd345828eb26c5c05",
+      "animation_sha256": "c03d855720741d9c7f365ae34247686cca980e02922570399b501ea05c1873d5",
+      "bones": 27,
+      "slots": 8,
+      "ik": 8,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 8
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/turtles/turtles.atlas.txt"
+      ],
+      "animation_count": 11,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "e3979bf33986e03d235571c2cf0103563784cf9b6ac5d97b8ea06ec997f25009",
+          "duration": 0.7667,
+          "timelines": 83,
+          "keys": 182,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 109,
+            "stepped": 73
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "b7b55c005c2ebca024c8afd3d491eadb1f2838380475be83b36ca99cd66ad369",
+          "duration": 0.6667,
+          "timelines": 81,
+          "keys": 115,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 98,
+            "stepped": 17
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "bca71692ec2b0c3a30636bb009aa60b9ae5887b5c2745295db2e59e9a2cfd2d0",
+          "duration": 0.4333,
+          "timelines": 81,
+          "keys": 177,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 80,
+            "linear": 97
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_02",
+          "content_sha256": "98f0aa16e4e7e1d7451583f390d9e5b7948c7ae714fc18d320d12fb16cea8386",
+          "duration": 0.6667,
+          "timelines": 81,
+          "keys": 330,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 230,
+            "linear": 100
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie_01",
+          "content_sha256": "10c31048176736af9452e7c67fc9a29e98b383461a81b108b7120929a1c50f6d",
+          "duration": 0.8333,
+          "timelines": 81,
+          "keys": 175,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 79,
+            "linear": 96
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie_02",
+          "content_sha256": "30babd6c6e2661bd9eb4d872233d18f241f806adc89f10d539f67f37168d8ddc",
+          "duration": 2.3333,
+          "timelines": 81,
+          "keys": 171,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 73,
+            "linear": 98
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_03",
+          "content_sha256": "6ae4a3509484961ee5d71c5388e4a29765a9ca9e59d3773b9605c2523ec166d6",
+          "duration": 4.2333,
+          "timelines": 81,
+          "keys": 365,
+          "max_keys_per_timeline": 11,
+          "curves": {
+            "stepped": 235,
+            "linear": 130
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "790e0fa154263dd61d6c378eab6a9203ebeca41f0af6636c247a76289638d792",
+          "duration": 1.6667,
+          "timelines": 82,
+          "keys": 257,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 119,
+            "linear": 138
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "1a08665ebf61cf82de5edadd9e9fe135f253976648134b0f8a16c5bd44aade03",
+          "duration": 1.6667,
+          "timelines": 82,
+          "keys": 261,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 122,
+            "linear": 139
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "070e675c646e1f418d36ab0bc6351369b805c6edbb621f8140c036a1444d645a",
+          "duration": 1.3333,
+          "timelines": 82,
+          "keys": 230,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 78,
+            "linear": 152
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "f9a17a4d2e8631c9ea9d6693bee0fd4272db348f144b110cbd6d93db2c1c1523",
+          "duration": 2,
+          "timelines": 82,
+          "keys": 230,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 78,
+            "linear": 152
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/ursidae/ursidae.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "1417ac4c28377c25f5d58003480996eb3d952f25b2a38b6348e68aedb3bb679a",
+      "animation_sha256": "dc55189d9eb546ea38d2a0d9a46f9199a302722f9ac2938abda9a592664237b0",
+      "bones": 30,
+      "slots": 8,
+      "ik": 8,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 8
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/ursidae/2.atlas.txt"
+      ],
+      "animation_count": 12,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "e2fa97ff56285d1ef20a0eef873712f1af159a9d2e8e5421ce0ba0af2dc68d4d",
+          "duration": 1.1667,
+          "timelines": 92,
+          "keys": 243,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 159,
+            "stepped": 84
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack_02",
+          "content_sha256": "c9ac4c0e1d1ecdea81d4cd43bf26dca5072e11b1a8c9c7d8695f378bb3ee23d7",
+          "duration": 1.1333,
+          "timelines": 93,
+          "keys": 275,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 74,
+            "linear": 201
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "02626aae88bb6ed5c5e329793342ad683cfbe0150951b69ee8d1a8a88783732b",
+          "duration": 1,
+          "timelines": 90,
+          "keys": 142,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 124,
+            "stepped": 18
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "f1f74a532e31f8453bdcbaf4f0a3a42c8a56a88c3a526c8fda4c1f532e9b87ac",
+          "duration": 0.7667,
+          "timelines": 90,
+          "keys": 195,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 79,
+            "linear": 116
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_02",
+          "content_sha256": "e2d3d965b0844510159f09583cc896f4a93b96ce5f8992db1b73bcb67b610a51",
+          "duration": 0.3667,
+          "timelines": 90,
+          "keys": 191,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 84,
+            "linear": 107
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie_01",
+          "content_sha256": "c9a611511e18db9e47e299379ee7442e5b56ee808b187e995e3e9520629b44fb",
+          "duration": 2,
+          "timelines": 90,
+          "keys": 204,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 89,
+            "linear": 115
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie_02",
+          "content_sha256": "975a0d17f8c3eaf9cec0f2ae467f920fae67d9f866ec288b958a0e12c70d0e17",
+          "duration": 4,
+          "timelines": 90,
+          "keys": 226,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 79,
+            "linear": 147
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie_03",
+          "content_sha256": "3c13f7537fe155a96deee2a436edefce4941da346285ba929f70ab1c65deb18d",
+          "duration": 3.8,
+          "timelines": 90,
+          "keys": 321,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 169,
+            "linear": 152
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "095bccaa84dc69571d649d3cbb92b987d85319e0ade924b793974543db733500",
+          "duration": 2,
+          "timelines": 91,
+          "keys": 308,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 115,
+            "linear": 193
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump3",
+          "content_sha256": "c26482ac010d51de687a2aebf42d6fb99827141c57e91acd8bfc2817179b53b1",
+          "duration": 2,
+          "timelines": 91,
+          "keys": 310,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 129,
+            "linear": 181
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "6adf92f14bca15bf8322126ef294a7e6896cbf5784e4dd34bac9873dd6126223",
+          "duration": 0.6667,
+          "timelines": 92,
+          "keys": 256,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "linear": 168,
+            "stepped": 88
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "235962010cffe504836e4137dc753146d2f3669785647d6ec07a9cf4dc981aee",
+          "duration": 2,
+          "timelines": 90,
+          "keys": 239,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 74,
+            "linear": 165
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/小型哺乳兽/rabbit/rabbit.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "d451f19a2074d30192ddd6e6aa8c7a8a09ab99092c8ffd1bd8552230faeed0ed",
+      "animation_sha256": "531538b03ba3f64f3855e01b06c95319e5212ed3b37913794d72fc135834b788",
+      "bones": 32,
+      "slots": 7,
+      "ik": 8,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 7,
+        "linkedmesh": 1
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/小型哺乳兽/rabbit/rabbit(1).atlas.txt"
+      ],
+      "animation_count": 9,
+      "animations": [
+        {
+          "name": "attack_01",
+          "content_sha256": "f7449976a34d3fb905723ce08dfbca2066b2f369962f2f3cd40efb8363a0e1c6",
+          "duration": 1,
+          "timelines": 31,
+          "keys": 241,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "linear": 217,
+            "stepped": 24
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die_01",
+          "content_sha256": "9276738271ab81a0b711f79217d5cf2aac883046e4eb1e05dbae691e7d804baf",
+          "duration": 0.7333,
+          "timelines": 24,
+          "keys": 146,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 110,
+            "stepped": 36
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit_01",
+          "content_sha256": "0b1f6a79218a087d9df0bd9a5958731400779f10425a6a0503f02459bfd4af97",
+          "duration": 0.6667,
+          "timelines": 14,
+          "keys": 58,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 56,
+            "stepped": 2
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_01",
+          "content_sha256": "3c6e03fac33140b7ba94aa84eaf43f3cc171c32d93a541f09f8cbf52d3130ac5",
+          "duration": 1.6667,
+          "timelines": 12,
+          "keys": 55,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 51,
+            "stepped": 4
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_02",
+          "content_sha256": "596f760337da0db5a0ed48b6ac85859777d2a11061d41fe6d827bf10dc3962d1",
+          "duration": 2.3333,
+          "timelines": 15,
+          "keys": 145,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 12,
+            "linear": 133
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle_03",
+          "content_sha256": "f90e6e1af09536dbd334ccc59f1d17b4d4bdd2e59f34196c05de59736ffbe6ec",
+          "duration": 1.8333,
+          "timelines": 19,
+          "keys": 127,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 14,
+            "linear": 113
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump_01",
+          "content_sha256": "d15fc696861acc3f988bd365c27c7b29d990cb931a791c8d58765cce44eec976",
+          "duration": 1.2,
+          "timelines": 28,
+          "keys": 242,
+          "max_keys_per_timeline": 11,
+          "curves": {
+            "linear": 191,
+            "stepped": 51
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run_01",
+          "content_sha256": "62af4bb87956b7d0a0cbfc85f9585e31e754f1d28bf6266804a5447ecc5c3a15",
+          "duration": 0.5333,
+          "timelines": 20,
+          "keys": 88,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 88
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk_01",
+          "content_sha256": "9cb368bd64c62dda411ea9af5806b150c3a9d78fa011b9c90f70580a148359ad",
+          "duration": 0.6667,
+          "timelines": 19,
+          "keys": 87,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 86,
+            "stepped": 1
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/昆虫类/skeleton.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "36ebb3378a8c88ada0595a8fd4da476e4fda7ec3be7ef497950c5bfa65f6a9d1",
+      "animation_sha256": "23e8db65519de0b4f878ea604997e8580cf106ad1002445516a937a00f1d54f6",
+      "bones": 64,
+      "slots": 10,
+      "ik": 18,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 8,
+        "region": 1
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/昆虫类/螳螂.atlas.txt"
+      ],
+      "animation_count": 15,
+      "animations": [
+        {
+          "name": "attack",
+          "content_sha256": "cb39b025381c81f1d3961dd0b542d1ebd0c6c8e5f4320ec56de1c7f4502d51a4",
+          "duration": 1,
+          "timelines": 192,
+          "keys": 616,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 270,
+            "linear": 346
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack2",
+          "content_sha256": "3b7b6bc1a189729f3108d25aea0f1a1da5da206a51ab74857b4891c4db6a1a8d",
+          "duration": 1,
+          "timelines": 193,
+          "keys": 623,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 270,
+            "linear": 353
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "fae7a686564502468b2bea9a719b6334f6af44e880f4cfadbf7d5d478aae72dc",
+          "duration": 1.1333,
+          "timelines": 192,
+          "keys": 517,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 222,
+            "linear": 295
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "68d1bcd19211a610e54a87d4c9a4cd5e319c55399df4998324a230af92aad2e4",
+          "duration": 0.8,
+          "timelines": 192,
+          "keys": 452,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 164,
+            "linear": 288
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "ide",
+          "content_sha256": "c7034ca19c5983ed2ae980468e78b6ba1b9c6f1efdff73e48bba38560414f4eb",
+          "duration": 1.3333,
+          "timelines": 192,
+          "keys": 459,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 209,
+            "linear": 250
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "ide2",
+          "content_sha256": "7d6edaff6981d34e736e848755318684e53788a21a6ba1e1e517ee2029d3fc0c",
+          "duration": 2.1,
+          "timelines": 192,
+          "keys": 485,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 190,
+            "linear": 295
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "e4931c60bcf22daefaa0433bdab541b2f6866d94db9184f433409f6d9a5fc62a",
+          "duration": 1.9333,
+          "timelines": 193,
+          "keys": 782,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 405,
+            "linear": 377
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run1",
+          "content_sha256": "f2ed081be23b1850bcd2dacd39e38d7f3a4189a3a91b4b2933caa2f53a90b79e",
+          "duration": 0.6667,
+          "timelines": 193,
+          "keys": 492,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 319,
+            "stepped": 173
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run2",
+          "content_sha256": "c571015207012a72ae30d0e0b252719668994931e5b29602ff2bf115e578f23a",
+          "duration": 0.6667,
+          "timelines": 182,
+          "keys": 463,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 297,
+            "stepped": 166
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run3",
+          "content_sha256": "a5f0c5f73906ede1a1a9d975bb7505006b059dde1b2527ad755da2eb9d7b385f",
+          "duration": 0.6667,
+          "timelines": 182,
+          "keys": 467,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 301,
+            "stepped": 166
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "98a1923ccd81b024497ecad7e4357f76aa6805f3a77c52184ba083077f5a5181",
+          "duration": 2,
+          "timelines": 192,
+          "keys": 430,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 182,
+            "linear": 248
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk2",
+          "content_sha256": "52b85b8067341e7d6eef04da2cd05b82ab5d2dcc51c8430e160da04f4b9a7447",
+          "duration": 2,
+          "timelines": 192,
+          "keys": 430,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 182,
+            "linear": 248
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk3",
+          "content_sha256": "7e8bdea7f98a944cff90f2e544ab2a1972e16169993eb0953f2595b2fdf1a002",
+          "duration": 1.6667,
+          "timelines": 192,
+          "keys": 433,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 182,
+            "linear": 251
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk4",
+          "content_sha256": "76dd132e7404ef6ad78da9c4cfbca597c1133cdf8c573d88e17fecd0a5c9ab9d",
+          "duration": 1.3333,
+          "timelines": 192,
+          "keys": 420,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 182,
+            "linear": 238
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk5",
+          "content_sha256": "6f5e316a367369a8a96439abccf603ae67e1ae9e7d787a872e7bad05ef18d157",
+          "duration": 1.3333,
+          "timelines": 193,
+          "keys": 492,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 319,
+            "stepped": 173
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/蜥鳄型爬兽/skeleton.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "8e600c3a9c7520d26dc32e572eed90f0844f3f6a9f63c4f053de3e76640c0a24",
+      "animation_sha256": "bb352083637123935dd589adadca664a692854e45fb6e74d5aded68a1c93bb44",
+      "bones": 35,
+      "slots": 8,
+      "ik": 8,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 6,
+        "region": 1
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/蜥鳄型爬兽/巨蜥.atlas.txt"
+      ],
+      "animation_count": 18,
+      "animations": [
+        {
+          "name": "attack",
+          "content_sha256": "95d770319cb75fc8c30a21ba93aec87cd53492f10a68c799b6be3c0184345955",
+          "duration": 0.9,
+          "timelines": 108,
+          "keys": 274,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 173,
+            "stepped": 101
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "7f511ab790800803c211a0fb8bd1f238125539a5f0ed7ab2636bdb308cae23f2",
+          "duration": 0.7333,
+          "timelines": 99,
+          "keys": 171,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 152,
+            "stepped": 19
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die2",
+          "content_sha256": "9caab6459eff6e1c6ac9b455bf648a47ad7566be7f8830fe229fd3bf6b518903",
+          "duration": 0.7333,
+          "timelines": 99,
+          "keys": 171,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 152,
+            "stepped": 19
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die3",
+          "content_sha256": "41034b3c97953589e5a7184ace350e9e3b1be8b021572418448831f90f751c6b",
+          "duration": 0.7333,
+          "timelines": 99,
+          "keys": 171,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "linear": 149,
+            "stepped": 22
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "4bebf40f9941d362a0b8e903a0ddf646906e42fe204bdb0f67d58e1c87fc2ad3",
+          "duration": 0.4,
+          "timelines": 99,
+          "keys": 257,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 106,
+            "linear": 151
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit2",
+          "content_sha256": "b8c64d0215f2cb726ccb4bfe41d241366d2db6291d4d8a4be6993ff099e055d2",
+          "duration": 0.4,
+          "timelines": 99,
+          "keys": 258,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 106,
+            "linear": 152
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie",
+          "content_sha256": "f5a47ead4c8e4b73123ca3abc194d56075a07c7cd77b4e64ac2b50f31487aa2e",
+          "duration": 2,
+          "timelines": 99,
+          "keys": 248,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "stepped": 109,
+            "linear": 139
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie2",
+          "content_sha256": "2980019dd1e00329f16b851df8b048eebf5fbff0c65f0bbe251dbc299852a072",
+          "duration": 2.6667,
+          "timelines": 140,
+          "keys": 365,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 154,
+            "linear": 211
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie3",
+          "content_sha256": "e201d44fb626552aecddf2467864ba3ff4a645b60748ae3b9e1f4fd7e2f27a3c",
+          "duration": 2,
+          "timelines": 100,
+          "keys": 295,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 106,
+            "linear": 189
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idie4",
+          "content_sha256": "5356de41ee34ffb30db8fb31bee0998d5205663ec0dd4e93dcd4c5245c4d7676",
+          "duration": 2,
+          "timelines": 99,
+          "keys": 264,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 101,
+            "linear": 163
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "JUMP3",
+          "content_sha256": "1d671884c1022029ab9cd6e10621e145363a2b4db0e1519d904e50dabf41e25a",
+          "duration": 1.3333,
+          "timelines": 36,
+          "keys": 197,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 173,
+            "stepped": 24
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "JUMP4",
+          "content_sha256": "e74b27ab8e7ce71d0a96119730ae1dec9abe6af4f97db9b41f9cf9142abfda48",
+          "duration": 1.3333,
+          "timelines": 36,
+          "keys": 194,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 169,
+            "stepped": 25
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run",
+          "content_sha256": "4419de37e8894293cd2facab0e618c3907c511e942fda04c872c27348ac7106e",
+          "duration": 1.5,
+          "timelines": 105,
+          "keys": 282,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 97,
+            "linear": 185
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run3",
+          "content_sha256": "fb4f80caee397c2f83f9281c2f80e281a056e50ab18f68c5b51cc664a3a27cac",
+          "duration": 0.9,
+          "timelines": 105,
+          "keys": 279,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 94,
+            "linear": 185
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run4",
+          "content_sha256": "c92e6af379e870cd6fb44808cfa1c2f9594e4972a4292da3253e013bdf078bb1",
+          "duration": 0.6,
+          "timelines": 91,
+          "keys": 277,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 67,
+            "linear": 210
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run5",
+          "content_sha256": "1f55d66d5a8e6afcab05685290ca9f8fce3d6727d7cd3331cf0e80e773b94726",
+          "duration": 0.6,
+          "timelines": 91,
+          "keys": 282,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 66,
+            "linear": 216
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "179fd758589d77446f14ec2e72e73fc24e5b0723db4f07f8876a0fd5275971fe",
+          "duration": 2.4,
+          "timelines": 101,
+          "keys": 391,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 167,
+            "linear": 224
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk2",
+          "content_sha256": "7c6cd956b33c9924ee584f038fba72e6b980cbaf9aaab1cdc618209526ad5125",
+          "duration": 2.9333,
+          "timelines": 105,
+          "keys": 357,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 99,
+            "linear": 258
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    },
+    {
+      "file": "spine动作库训练资料/象形巨兽/openai_1791427769_3_0_91064.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "61ee795bbf106212e73e4377777cf545a0486ebd7caef8976fa8dd814f22dcd0",
+      "animation_sha256": "4b2e1f8bb672a06c5851049d151bd7e652ed543a7e1b86d6258c06aa88c0fc7d",
+      "bones": 61,
+      "slots": 10,
+      "ik": 8,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 11
+      },
+      "atlas_candidates": [],
+      "animation_count": 24,
+      "animations": [
+        {
+          "name": "animation",
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "duration": 0,
+          "timelines": 0,
+          "keys": 0,
+          "max_keys_per_timeline": 0,
+          "curves": {},
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack4",
+          "content_sha256": "f9892d8bdbe179bf1973433c8a2621ab5b3adc6577414346924b8e0a38db832c",
+          "duration": 1.2,
+          "timelines": 159,
+          "keys": 417,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 255,
+            "stepped": 162
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die",
+          "content_sha256": "1b8c139ab05a0699882b662faee12c34f41fa1a5b64806a966c6e49852c427eb",
+          "duration": 1,
+          "timelines": 55,
+          "keys": 154,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "linear": 113,
+            "stepped": 41
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die2",
+          "content_sha256": "a25323f68b9f16d211ecf4d7cb6fa394ada6e6665b1baead3a4492942d5f18c2",
+          "duration": 1.1,
+          "timelines": 55,
+          "keys": 207,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 92,
+            "linear": 115
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die3",
+          "content_sha256": "d912afdc3ecbc06f2006b2108e096bf3c17199cde6daf4ad11ffc8decd6f9441",
+          "duration": 1.1667,
+          "timelines": 55,
+          "keys": 207,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 79,
+            "linear": 128
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die4",
+          "content_sha256": "d0aa978a0644c6960528e27913d15da7d126b3c9f972d81732a2a3253c97dfde",
+          "duration": 1.3333,
+          "timelines": 62,
+          "keys": 239,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 169,
+            "stepped": 70
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit",
+          "content_sha256": "0249462d9a41119296b0f770a4d168d413aac1af3de740624656b3e2417fc615",
+          "duration": 0.6667,
+          "timelines": 70,
+          "keys": 220,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 144,
+            "stepped": 76
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit2",
+          "content_sha256": "180a6668764b9e9ab977f3a8fb44d524e9938e998651261abe6c8c92850eaa11",
+          "duration": 3,
+          "timelines": 96,
+          "keys": 490,
+          "max_keys_per_timeline": 13,
+          "curves": {
+            "linear": 309,
+            "stepped": 181
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit3",
+          "content_sha256": "02e0ae8a0e9c1bcbc81d6ed02da3cedc6f154fb1ae2d2aeed504471494875da9",
+          "duration": 2.8333,
+          "timelines": 96,
+          "keys": 486,
+          "max_keys_per_timeline": 13,
+          "curves": {
+            "linear": 301,
+            "stepped": 185
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hit4",
+          "content_sha256": "def0dc1fe1ac2c1316ff44c07d32686722972a53b50e065ceb40b0da749c13e9",
+          "duration": 2.6667,
+          "timelines": 102,
+          "keys": 441,
+          "max_keys_per_timeline": 13,
+          "curves": {
+            "linear": 281,
+            "stepped": 160
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel",
+          "content_sha256": "124dadd4afa3bdf5365be968874d2a2541ade4844aadb7d2818fb8c9209fd795",
+          "duration": 2,
+          "timelines": 20,
+          "keys": 65,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 65
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel2",
+          "content_sha256": "b4412ae27c0d3a5529796961426edb6e6f0066071a2cc2e8c51abe53d72aac1c",
+          "duration": 2,
+          "timelines": 166,
+          "keys": 381,
+          "max_keys_per_timeline": 4,
+          "curves": {
+            "linear": 233,
+            "stepped": 148
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel3",
+          "content_sha256": "0cee8165909e1e147b0905dfc2e2ab5ca9b1cbeff5f335fc771a3ebc00c52542",
+          "duration": 2.6667,
+          "timelines": 35,
+          "keys": 218,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 155,
+            "stepped": 63
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel4",
+          "content_sha256": "8870a5ca404610497bf08b9b37a4faef6d46a0bcb731ea285c5d90c8af554269",
+          "duration": 2.8333,
+          "timelines": 37,
+          "keys": 192,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 154,
+            "stepped": 38
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel5",
+          "content_sha256": "04879db00ded91af642de11d1a2c921d3fefb9d4fba1080a3baebfb77119df30",
+          "duration": 2.8333,
+          "timelines": 37,
+          "keys": 192,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 161,
+            "stepped": 31
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel6",
+          "content_sha256": "bfc6f12515ae97afaad3136bf4b72e89e2b5c761731fa0aabc9bf3a85322a142",
+          "duration": 2,
+          "timelines": 166,
+          "keys": 426,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "linear": 250,
+            "stepped": 176
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel7",
+          "content_sha256": "f9978ff9517c333c3bfeb8249fdc4891ea69747111f18171a3210e660016f49f",
+          "duration": 2,
+          "timelines": 56,
+          "keys": 262,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 81,
+            "linear": 181
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idel8",
+          "content_sha256": "e72b45fc1094a55fb0251443284698905074688cbaf3c3cd152aa6779c592233",
+          "duration": 2,
+          "timelines": 57,
+          "keys": 262,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 80,
+            "linear": 182
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump",
+          "content_sha256": "6607534cfd447d24087930a4d5ff2743f1bd68465e92645d87528aff8b00d544",
+          "duration": 3,
+          "timelines": 130,
+          "keys": 535,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "linear": 325,
+            "stepped": 210
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump2",
+          "content_sha256": "2847a2c337cf833ff78e961146c37be6ac1a367dd7acb4411fee7c10b409ad7f",
+          "duration": 3,
+          "timelines": 130,
+          "keys": 535,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "linear": 327,
+            "stepped": 208
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run5",
+          "content_sha256": "2ad33d853034feebe472782f8e618b85cbd2c8e538b6024658380a1665e223a3",
+          "duration": 1.1667,
+          "timelines": 159,
+          "keys": 529,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 223,
+            "linear": 306
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run6",
+          "content_sha256": "29a20f10f4df9b3a2223e42ae8c7c8e66b55da65614c519420410eab3e9e9ed4",
+          "duration": 1.1667,
+          "timelines": 159,
+          "keys": 471,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "stepped": 185,
+            "linear": 286
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk",
+          "content_sha256": "c287bed9cf073a69505658b57617b79fc3a5cfc94c077c4986ec0325e17cd40d",
+          "duration": 2,
+          "timelines": 145,
+          "keys": 493,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 207,
+            "linear": 286
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk2",
+          "content_sha256": "9c49426625615b6a275bb1504047ed701b5a7822d46c35a354ba606d4f78b248",
+          "duration": 2,
+          "timelines": 128,
+          "keys": 391,
+          "max_keys_per_timeline": 6,
+          "curves": {
+            "stepped": 139,
+            "linear": 252
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": [
+        "animation"
+      ]
+    },
+    {
+      "file": "spine动作库训练资料/马形奇蹄兽/horse/skeleton.json",
+      "kind": "rig",
+      "version": "3.7-from-3.8-from-4.0-from-4.1.24",
+      "converted": true,
+      "file_sha256": "9b83fe5314f0a6df29328def8a1ba85b971f5c2006fee0123db449244e28ec8b",
+      "animation_sha256": "6d2c5393077765ffd8514bcf484a25649eb5f0312c72eb0cf0f2419033436fae",
+      "bones": 45,
+      "slots": 8,
+      "ik": 12,
+      "transform_constraints": 0,
+      "path_constraints": 0,
+      "skins_format": "dict",
+      "attachments_by_type": {
+        "mesh": 7,
+        "region": 2
+      },
+      "atlas_candidates": [
+        "spine动作库训练资料/马形奇蹄兽/horse/horse.atlas.txt"
+      ],
+      "animation_count": 13,
+      "animations": [
+        {
+          "name": "attack-ta",
+          "content_sha256": "dd5e0d8ab71ecb298ef7aabf768b20908c08e6cf9982b27b17f9ad802294fb50",
+          "duration": 2.0667,
+          "timelines": 180,
+          "keys": 827,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 407,
+            "linear": 420
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack-ta2",
+          "content_sha256": "aff28696d7c89aaa664e59dd796cfe9083dd9788bd234731fb3523ac5d894f14",
+          "duration": 2.0667,
+          "timelines": 180,
+          "keys": 821,
+          "max_keys_per_timeline": 12,
+          "curves": {
+            "stepped": 406,
+            "linear": 415
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "attack2-e2-q",
+          "content_sha256": "473b493d2a5850112528eea014079fa0621f43e3e5c0e63e985d949ced1ba681",
+          "duration": 0.7667,
+          "timelines": 180,
+          "keys": 415,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 174,
+            "linear": 241
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die7-e4-q2",
+          "content_sha256": "f0ff7c552059b83ea930ca119c5c0b3b8016ff3cbd7f059aee1e35a63481b930",
+          "duration": 1,
+          "timelines": 173,
+          "keys": 713,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 387,
+            "linear": 326
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "die8-q",
+          "content_sha256": "17eb947ae23613251afc452aceae03c784a72f832aa153be11ac332f7f2e235e",
+          "duration": 1,
+          "timelines": 173,
+          "keys": 713,
+          "max_keys_per_timeline": 10,
+          "curves": {
+            "stepped": 387,
+            "linear": 326
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "hurt2-e2-q2-e",
+          "content_sha256": "4e02290f1b7ab5b0d34432c4e82e06e2410e19d673d8a33a07c53538b9a6bc47",
+          "duration": 1,
+          "timelines": 173,
+          "keys": 405,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 184,
+            "linear": 221
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle-n-q",
+          "content_sha256": "12344f4b8abed06a5797e41f10c4d1b7ba7ac93502f4c67230f2a223fb674d77",
+          "duration": 1.4333,
+          "timelines": 176,
+          "keys": 392,
+          "max_keys_per_timeline": 5,
+          "curves": {
+            "stepped": 166,
+            "linear": 226
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle4-e2-q",
+          "content_sha256": "a2ea1c39f9cdf51676ae87b566e230479a67bcac9f3adf98f4c6e53933ffdf54",
+          "duration": 4,
+          "timelines": 166,
+          "keys": 456,
+          "max_keys_per_timeline": 11,
+          "curves": {
+            "linear": 288,
+            "stepped": 168
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "idle8-e-q",
+          "content_sha256": "774ccd428e232a4f6f8e246fd7e4ee3caa3b9fbceeffd6141b6e822930b36daa",
+          "duration": 2.6333,
+          "timelines": 170,
+          "keys": 432,
+          "max_keys_per_timeline": 8,
+          "curves": {
+            "stepped": 164,
+            "linear": 268
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump6-q3",
+          "content_sha256": "516c043537a1580ef48fa4eb15222391c9634cc655a664815a6893fdc78db300",
+          "duration": 1.0667,
+          "timelines": 181,
+          "keys": 543,
+          "max_keys_per_timeline": 16,
+          "curves": {
+            "stepped": 201,
+            "linear": 342
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "jump6-q3-queren",
+          "content_sha256": "9ecc436ce9a8f16ce7d047d4e642d90906e8d7d0322889af28af6f58a90bac23",
+          "duration": 1,
+          "timelines": 181,
+          "keys": 548,
+          "max_keys_per_timeline": 15,
+          "curves": {
+            "stepped": 205,
+            "linear": 343
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "run7-2",
+          "content_sha256": "0ee65e0092a7573a3897b9fc1c273db8a005b3e2bcfaa73702f1105d24133105",
+          "duration": 0.6667,
+          "timelines": 178,
+          "keys": 1132,
+          "max_keys_per_timeline": 7,
+          "curves": {
+            "stepped": 799,
+            "linear": 333
+          },
+          "possible_bake_tracks": []
+        },
+        {
+          "name": "walk-n7-q3-f2",
+          "content_sha256": "c88e732512d5df8ec9a35d918046ab128f9364ba8bb57482850e00ca00f464bb",
+          "duration": 1.3333,
+          "timelines": 180,
+          "keys": 912,
+          "max_keys_per_timeline": 9,
+          "curves": {
+            "linear": 372,
+            "stepped": 540
+          },
+          "possible_bake_tracks": []
+        }
+      ],
+      "duplicate_animations": [],
+      "zero_key_animations": []
+    }
+  ]
+}

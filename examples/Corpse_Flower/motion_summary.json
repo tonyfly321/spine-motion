@@ -1,0 +1,56 @@
+[
+  {
+    "name": "idle",
+    "duration": 2.4,
+    "loop": true,
+    "tracks": 41,
+    "keys": 83,
+    "maxKeys": 4,
+    "sceneSpeed": 0
+  },
+  {
+    "name": "idle_special",
+    "duration": 3.6,
+    "loop": false,
+    "tracks": 41,
+    "keys": 117,
+    "maxKeys": 6,
+    "sceneSpeed": 0
+  },
+  {
+    "name": "walk",
+    "duration": 2.4,
+    "loop": true,
+    "tracks": 41,
+    "keys": 128,
+    "maxKeys": 7,
+    "sceneSpeed": 32.432432432432435
+  },
+  {
+    "name": "run",
+    "duration": 1,
+    "loop": true,
+    "tracks": 41,
+    "keys": 128,
+    "maxKeys": 7,
+    "sceneSpeed": 121.62162162162163
+  },
+  {
+    "name": "hit",
+    "duration": 0.7,
+    "loop": false,
+    "tracks": 41,
+    "keys": 105,
+    "maxKeys": 5,
+    "sceneSpeed": 0
+  },
+  {
+    "name": "attack",
+    "duration": 1.4,
+    "loop": false,
+    "tracks": 42,
+    "keys": 149,
+    "maxKeys": 7,
+    "sceneSpeed": 0
+  }
+]

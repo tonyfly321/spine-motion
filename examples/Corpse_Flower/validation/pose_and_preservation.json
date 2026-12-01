@@ -1,0 +1,920 @@
+{
+  "runtime": "spine-webgl 4.1.56 / JSON 4.1.24",
+  "selectedPoseTimePolicy": "Evaluate named event at Math.fround(time) to match runtime Float32 timeline storage; no time grid.",
+  "sourceRigPreserved": true,
+  "originalAnimationPreserved": true,
+  "exactlySixAdded": true,
+  "selectedPoseCount": 36,
+  "contactChecks": [
+    {
+      "animation": "walk",
+      "root": "right",
+      "event": "start",
+      "time": 0,
+      "tip": [
+        361.15850248157653,
+        -40.419581897303104
+      ],
+      "goal": [
+        361.1585023687014,
+        -40.41958234675744
+      ],
+      "error": 4.6341125258349133e-7,
+      "ankleDistance": 146.5678270149404,
+      "chainLength": 209.37,
+      "serializedTip": [
+        361.15849520217535,
+        -40.41959811237187
+      ],
+      "serializedError": 0.000017318016471371873,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "walk",
+      "root": "right",
+      "event": "right_swing_peak",
+      "time": 0.275,
+      "tip": [
+        391.1585019552157,
+        -28.4195820413099
+      ],
+      "goal": [
+        391.1585023687014,
+        -28.419582346757437
+      ],
+      "error": 5.140706675236648e-7,
+      "ankleDistance": 173.07936908443332,
+      "chainLength": 209.37,
+      "serializedTip": [
+        391.15852720398095,
+        -28.41960473697448
+      ],
+      "serializedError": 0.0000334381956560385,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "walk",
+      "root": "right",
+      "event": "right_contact",
+      "time": 0.55,
+      "tip": [
+        421.1585026469176,
+        -40.41958194910123
+      ],
+      "goal": [
+        421.1585023687014,
+        -40.41958234675744
+      ],
+      "error": 4.853191828594463e-7,
+      "ankleDistance": 204.68341286869833,
+      "chainLength": 209.37,
+      "serializedTip": [
+        421.1584857986942,
+        -40.4194954970155
+      ],
+      "serializedError": 0.00008841630401014799,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "walk",
+      "root": "right",
+      "event": "end",
+      "time": 2.4,
+      "tip": [
+        361.1585024815766,
+        -40.4195818973031
+      ],
+      "goal": [
+        361.1585023687014,
+        -40.41958234675744
+      ],
+      "error": 4.634112733205232e-7,
+      "ankleDistance": 146.56782711983874,
+      "chainLength": 209.37,
+      "serializedTip": [
+        361.15849520217535,
+        -40.41959811237187
+      ],
+      "serializedError": 0.000017318016471371873,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "walk",
+      "root": "center",
+      "event": "start",
+      "time": 0,
+      "tip": [
+        49.11885722511791,
+        -175.38570943174142
+      ],
+      "goal": [
+        49.11885269493806,
+        -175.38571155370911
+      ],
+      "error": 0.000005002526993624819,
+      "ankleDistance": 128.15547091062194,
+      "chainLength": 134.71,
+      "serializedTip": [
+        49.11879283062075,
+        -175.38567466565715
+      ],
+      "serializedError": 0.00007031688890595595,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "walk",
+      "root": "center",
+      "event": "center_liftoff",
+      "time": 0.8,
+      "tip": [
+        23.17291115565118,
+        -175.3857091698509
+      ],
+      "goal": [
+        23.17290674899212,
+        -175.38571155370911
+      ],
+      "error": 0.000005010132136238849,
+      "ankleDistance": 129.19129300082534,
+      "chainLength": 134.71,
+      "serializedTip": [
+        23.17291999500728,
+        -175.38573171503808
+      ],
+      "serializedError": 0.00002412335182264273,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "walk",
+      "root": "center",
+      "event": "center_swing_peak",
+      "time": 1.075,
+      "tip": [
+        53.17291094738834,
+        -166.3857095481233
+      ],
+      "goal": [
+        53.1729067489921,
+        -166.38571155370911
+      ],
+      "error": 0.000004652838434974313,
+      "ankleDistance": 123.17704445778865,
+      "chainLength": 134.71,
+      "serializedTip": [
+        53.172895786710214,
+        -166.38568386909637
+      ],
+      "serializedError": 0.00002977598708717578,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "walk",
+      "root": "center",
+      "event": "center_contact",
+      "time": 1.35,
+      "tip": [
+        83.1729114272812,
+        -175.38570972892202
+      ],
+      "goal": [
+        83.17290674899212,
+        -175.38571155370911
+      ],
+      "error": 0.000005021577114426756,
+      "ankleDistance": 136.52053612074138,
+      "chainLength": 134.71,
+      "serializedTip": [
+        83.17293016078395,
+        -175.38574903108142
+      ],
+      "serializedError": 0.00004418897409273142,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "walk",
+      "root": "center",
+      "event": "end",
+      "time": 2.4,
+      "tip": [
+        49.118857225117914,
+        -175.38570943174142
+      ],
+      "goal": [
+        49.11885269493806,
+        -175.38571155370911
+      ],
+      "error": 0.00000500252700005934,
+      "ankleDistance": 128.15547114213123,
+      "chainLength": 134.71,
+      "serializedTip": [
+        49.11879283062075,
+        -175.38567466565715
+      ],
+      "serializedError": 0.00007031688890595595,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "walk",
+      "root": "left",
+      "event": "start",
+      "time": 0,
+      "tip": [
+        -380.204741182563,
+        -25.562176801153647
+      ],
+      "goal": [
+        -380.20474080396275,
+        -25.5621761911893
+      ],
+      "error": 7.179099183330271e-7,
+      "ankleDistance": 185.519498938349,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -380.20468585613594,
+        -25.56219608188176
+      ],
+      "serializedError": 0.00005843717410763314,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "walk",
+      "root": "left",
+      "event": "left_liftoff",
+      "time": 1.6,
+      "tip": [
+        -432.0966323654705,
+        -25.562176551396163
+      ],
+      "goal": [
+        -432.0966326958546,
+        -25.5621761911893
+      ],
+      "error": 4.887766908370242e-7,
+      "ankleDistance": 236.6699262288058,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -432.09662624805685,
+        -25.5622091521548
+      ],
+      "serializedError": 0.00003358570146212984,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "walk",
+      "root": "left",
+      "event": "left_swing_peak",
+      "time": 1.875,
+      "tip": [
+        -402.09663340389164,
+        -13.562176583412192
+      ],
+      "goal": [
+        -402.0966326958546,
+        -13.562176191189302
+      ],
+      "error": 8.094165917772536e-7,
+      "ankleDistance": 204.17307957417597,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -402.0966559984753,
+        -13.562189999583062
+      ],
+      "serializedError": 0.00002708659941604697,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "walk",
+      "root": "left",
+      "event": "left_contact",
+      "time": 2.15,
+      "tip": [
+        -372.0966331863343,
+        -25.562176840034198
+      ],
+      "goal": [
+        -372.0966326958546,
+        -25.5621761911893
+      ],
+      "error": 8.133695517920625e-7,
+      "ankleDistance": 177.83189087969777,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -372.0966029766437,
+        -25.562201640468523
+      ],
+      "serializedError": 0.000039126682863850946,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "walk",
+      "root": "left",
+      "event": "end",
+      "time": 2.4,
+      "tip": [
+        -380.20474118256305,
+        -25.562176801153647
+      ],
+      "goal": [
+        -380.20474080396275,
+        -25.5621761911893
+      ],
+      "error": 7.179099483102334e-7,
+      "ankleDistance": 185.51949896380907,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -380.20468585613594,
+        -25.56219608188176
+      ],
+      "serializedError": 0.00005843717410763314,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "run",
+      "root": "right",
+      "event": "start",
+      "time": 0,
+      "tip": [
+        328.15850251675863,
+        -40.4195819067604
+      ],
+      "goal": [
+        328.1585023687014,
+        -40.41958234675744
+      ],
+      "error": 4.6423951908947943e-7,
+      "ankleDistance": 114.56199309291944,
+      "chainLength": 209.37,
+      "serializedTip": [
+        328.158453266571,
+        -40.419587459941795
+      ],
+      "serializedError": 0.00004936763989401856,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "run",
+      "root": "right",
+      "event": "right_swing_peak",
+      "time": 0.13,
+      "tip": [
+        373.1585020159126,
+        -24.419582069282484
+      ],
+      "goal": [
+        373.15850236870136,
+        -24.419582346757437
+      ],
+      "error": 4.488343557456392e-7,
+      "ankleDistance": 154.42596405345026,
+      "chainLength": 209.37,
+      "serializedTip": [
+        373.158459744769,
+        -24.419591883063827
+      ],
+      "serializedError": 0.00004367769166618638,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "run",
+      "root": "right",
+      "event": "right_contact",
+      "time": 0.26,
+      "tip": [
+        418.15850269335743,
+        -40.41958196152416
+      ],
+      "goal": [
+        418.1585023687014,
+        -40.41958234675744
+      ],
+      "error": 5.037918281195574e-7,
+      "ankleDistance": 200.81427028386815,
+      "chainLength": 209.37,
+      "serializedTip": [
+        418.15850712528203,
+        -40.41950147453425
+      ],
+      "serializedError": 0.00008101198394210424,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "run",
+      "root": "right",
+      "event": "end",
+      "time": 1,
+      "tip": [
+        328.15850251675863,
+        -40.4195819067604
+      ],
+      "goal": [
+        328.1585023687014,
+        -40.41958234675744
+      ],
+      "error": 4.6423951908947943e-7,
+      "ankleDistance": 114.56199309291944,
+      "chainLength": 209.37,
+      "serializedTip": [
+        328.158453266571,
+        -40.419587459941795
+      ],
+      "serializedError": 0.00004936763989401856,
+      "effectiveReach": 218.49758717451863
+    },
+    {
+      "animation": "run",
+      "root": "center",
+      "event": "start",
+      "time": 0,
+      "tip": [
+        36.213451823586894,
+        -175.3857094364013
+      ],
+      "goal": [
+        36.21344728953265,
+        -175.38571155370911
+      ],
+      "error": 0.00000500406237456938,
+      "ankleDistance": 124.01766601655522,
+      "chainLength": 134.71,
+      "serializedTip": [
+        36.21351716135402,
+        -175.38572131429058
+      ],
+      "serializedError": 0.0000705502684022923,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "run",
+      "root": "center",
+      "event": "center_liftoff",
+      "time": 0.3333,
+      "tip": [
+        -4.327088930841832,
+        -175.3857089857549
+      ],
+      "goal": [
+        -4.327093251007881,
+        -175.38571155370911
+      ],
+      "error": 0.000005025756022497324,
+      "ankleDistance": 132.03631382748156,
+      "chainLength": 134.71,
+      "serializedTip": [
+        -4.327080662577629,
+        -175.38573135218178
+      ],
+      "serializedError": 0.000023461630293636905,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "run",
+      "root": "center",
+      "event": "center_swing_peak",
+      "time": 0.4633,
+      "tip": [
+        40.672910922116586,
+        -163.38570962161322
+      ],
+      "goal": [
+        40.672906748992055,
+        -163.38571155370911
+      ],
+      "error": 0.000004598691434160881,
+      "ankleDistance": 118.83645944658227,
+      "chainLength": 134.71,
+      "serializedTip": [
+        40.67288673379518,
+        -163.38566577570964
+      ],
+      "serializedError": 0.00004996231921973391,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "run",
+      "root": "center",
+      "event": "center_contact",
+      "time": 0.5933,
+      "tip": [
+        85.67291147677648,
+        -175.38570983682558
+      ],
+      "goal": [
+        85.67290674899212,
+        -175.38571155370911
+      ],
+      "error": 0.000005029874152888838,
+      "ankleDistance": 134.04780918646637,
+      "chainLength": 134.71,
+      "serializedTip": [
+        85.67291574721999,
+        -175.38571925681592
+      ],
+      "serializedError": 0.000011845081646446686,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "run",
+      "root": "center",
+      "event": "end",
+      "time": 1,
+      "tip": [
+        36.213451823586894,
+        -175.3857094364013
+      ],
+      "goal": [
+        36.21344728953265,
+        -175.38571155370911
+      ],
+      "error": 0.00000500406237456938,
+      "ankleDistance": 124.01766601655522,
+      "chainLength": 134.71,
+      "serializedTip": [
+        36.21351716135402,
+        -175.38572131429058
+      ],
+      "serializedError": 0.0000705502684022923,
+      "effectiveReach": 140.4734988010316
+    },
+    {
+      "animation": "run",
+      "root": "left",
+      "event": "start",
+      "time": 0,
+      "tip": [
+        -348.015552468686,
+        -25.56217696267904
+      ],
+      "goal": [
+        -348.0155516147735,
+        -25.5621761911893
+      ],
+      "error": 0.000001150809679480121,
+      "ankleDistance": 153.18750479147369,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -348.01550847225883,
+        -25.56220428500611
+      ],
+      "serializedError": 0.00005148338680975432,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "run",
+      "root": "left",
+      "event": "left_liftoff",
+      "time": 0.6667,
+      "tip": [
+        -429.09663235194023,
+        -25.562176547947352
+      ],
+      "goal": [
+        -429.0966326958546,
+        -25.5621761911893
+      ],
+      "error": 4.955334670910178e-7,
+      "ankleDistance": 233.11804121699322,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -429.0966163350936,
+        -25.562205773838947
+      ],
+      "serializedError": 0.00003380543834611993,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "run",
+      "root": "left",
+      "event": "left_swing_peak",
+      "time": 0.7967,
+      "tip": [
+        -384.09663358333853,
+        -9.562176606250326
+      ],
+      "goal": [
+        -384.0966326958547,
+        -9.562176191189302
+      ],
+      "error": 9.797465169135774e-7,
+      "ankleDistance": 185.5468896000219,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -384.09657574239554,
+        -9.56219490769518
+      ],
+      "serializedError": 0.000059950013343315216,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "run",
+      "root": "left",
+      "event": "left_contact",
+      "time": 0.9267,
+      "tip": [
+        -339.0966336411597,
+        -25.562176994705716
+      ],
+      "goal": [
+        -339.0966326958546,
+        -25.5621761911893
+      ],
+      "error": 0.0000012406612510788503,
+      "ankleDistance": 144.97120445414868,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -339.0966279519286,
+        -25.562210603013447
+      ],
+      "serializedError": 0.000034737277887809405,
+      "effectiveReach": 249.91643671290618
+    },
+    {
+      "animation": "run",
+      "root": "left",
+      "event": "end",
+      "time": 1,
+      "tip": [
+        -348.015552468686,
+        -25.56217696267904
+      ],
+      "goal": [
+        -348.0155516147736,
+        -25.5621761911893
+      ],
+      "error": 0.0000011508096373017277,
+      "ankleDistance": 153.18750479147374,
+      "chainLength": 236.84,
+      "serializedTip": [
+        -348.01550847225883,
+        -25.56220428500611
+      ],
+      "serializedError": 0.00005148338685738848,
+      "effectiveReach": 249.91643671290618
+    }
+  ],
+  "loopCurveTangents": [
+    {
+      "animation": "run",
+      "bone": "body_neck2b",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2c",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2d",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2e",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2f",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2g",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2h",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2i",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "right_arm",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "left_arm",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "right_arm2",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "left_arm2",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck",
+      "channel": "translate",
+      "component": "x",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target",
+      "channel": "translate",
+      "component": "x",
+      "start": -121.62163097089463,
+      "end": -121.62161997808623,
+      "difference": 0.000010992808398668785
+    },
+    {
+      "animation": "run",
+      "bone": "target",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target2",
+      "channel": "translate",
+      "component": "x",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target2",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target3",
+      "channel": "translate",
+      "component": "x",
+      "start": -121.6216216021602,
+      "end": -121.62161864712027,
+      "difference": 0.000002955039931862302
+    },
+    {
+      "animation": "run",
+      "bone": "target3",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target4",
+      "channel": "translate",
+      "component": "x",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target4",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target5",
+      "channel": "translate",
+      "component": "x",
+      "start": -121.62162345315168,
+      "end": -121.62163814756335,
+      "difference": 0.000014694411660798323
+    },
+    {
+      "animation": "run",
+      "bone": "target5",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target6",
+      "channel": "translate",
+      "component": "x",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "target6",
+      "channel": "translate",
+      "component": "y",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "head_mouth_open100%",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    },
+    {
+      "animation": "run",
+      "bone": "body_neck2",
+      "channel": "rotate",
+      "component": "value",
+      "start": 0,
+      "end": 0,
+      "difference": 0
+    }
+  ],
+  "maxSerializedContactError": 0.00008841630401014799,
+  "maxLoopTangentDifference": 0.000014694411660798323,
+  "continuousPlaybackVerified": false
+}
