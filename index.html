@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spine Motion · 动作预览站</title>
+<meta name="description" content="Spine Motion：用稀疏关键姿势编排动物与怪物 Spine 动画的 Codex 技能，含食人花六动作实时预览。">
+<meta name="theme-color" content="#eee9df">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eee9df;color:#302f27;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:920px;margin:0 auto;padding:56px 22px 72px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8b8574}
+h1{font-size:34px;line-height:1.25;margin:12px 0 14px;font-weight:600}
+.lead{font-size:15px;line-height:1.85;color:#666252;margin:0 0 34px;max-width:640px}
+.card{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#faf8f2;border:1px solid #d9d2c2;border-radius:14px;padding:24px 26px;text-decoration:none;color:inherit;transition:.16s}
+.card:hover{transform:translateY(-2px);border-color:#b9c79a;box-shadow:0 10px 26px rgba(63,60,45,.10)}
+.card h2{font-size:19px;margin:0 0 7px;font-weight:600}
+.card p{margin:0;font-size:13.5px;line-height:1.7;color:#6f6b5c}
+.go{font-size:13.5px;color:#4f6b26;border:1px solid #c2cf9f;background:#f1f4e6;border-radius:999px;padding:9px 18px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:30px 0 0}
+.mini{background:#f6f3ea;border:1px solid #ddd6c6;border-radius:11px;padding:16px 18px;text-decoration:none;color:inherit;display:block;transition:.16s}
+.mini:hover{border-color:#b9c79a}
+.mini b{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.mini span{font-size:12.5px;color:#787363;line-height:1.6}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid #ddd6c6;font-size:12.5px;color:#8b8574;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+a.plain{color:#4f6b26;text-decoration:none}
+@media(max-width:560px){main{padding:36px 18px 56px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Spine Motion</div>
+  <h1>用稀疏关键姿势，编排动物与怪物动画</h1>
+  <p class="lead">这套可复用的 Codex 技能，用少量关键姿势定义动作节奏，配合版本兼容的曲线数据，产出可校验的 Spine 骨骼动画。下面是「食人花」示例的六个动作，页面离线可用、图片已内嵌。</p>
+  <a class="card" href="examples/Corpse_Flower/preview.html">
+    <div>
+      <h2>食人花 · 六动作实时预览</h2>
+      <p>待机 / 特色待机 / 行走 / 奔跑 / 受击 / 攻击，可调速、可循环、可回初态。</p>
+    </div>
+    <span class="go">打开预览 →</span>
+  </a>
+  <div class="grid">
+    <a class="mini" href="https://github.com/tonyfly321/spine-motion"><b>源码仓库</b><span>全部技能文件、脚本与示例数据</span></a>
+    <a class="mini" href="https://github.com/tonyfly321/spine-motion/blob/main/spine-motion-authoring/SKILL.md"><b>技能说明</b><span>SKILL.md：编排流程、输入输出与约束</span></a>
+    <a class="mini" href="https://github.com/tonyfly321/spine-motion/tree/main/examples/Corpse_Flower"><b>示例素材</b><span>骨骼、图集、动作计划、姿势图与校验</span></a>
+    <a class="mini" href="https://github.com/tonyfly321/spine-motion/tree/main/spine-motion-authoring/references"><b>参考文档</b><span>spine-json、稀疏编排、物种档案</span></a>
+  </div>
+  <footer>
+    <span>静态站点 · GitHub Pages 托管</span>
+    <span>github.com/tonyfly321/spine-motion</span>
+  </footer>
+</main>
+</body>
+</html>
